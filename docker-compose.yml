@@ -1,0 +1,16 @@
+# Local Postgres for development and tests: `docker compose up -d`
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: steampulse
+      POSTGRES_PASSWORD: steampulse
+      POSTGRES_DB: steampulse
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/initdb:/docker-entrypoint-initdb.d:ro # also creates steampulse_test
+
+volumes:
+  pgdata:

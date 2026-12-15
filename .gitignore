@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# half-written files from an interrupted export
+data/exports/.*.tmp
+reports/.*.tmp

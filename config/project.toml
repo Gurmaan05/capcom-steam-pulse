@@ -1,0 +1,83 @@
+# Project settings and the games the pipeline tracks.
+#
+# app_id is the number in a game's Steam store URL:
+#   store.steampowered.com/app/2050650/Resident_Evil_4/  ->  2050650
+#
+# Every run checks each app_id against Steam's store data and logs a data
+# quality failure if Steam doesn't list Capcom as the publisher, so a typo
+# here shows up in the daily report instead of silently tracking the wrong game.
+
+[project]
+# Paste your Tableau Public link here once the dashboard is published.
+# The daily report links to it.
+dashboard_url = ""
+
+[[games]]
+app_id = 3764200
+name = "Resident Evil Requiem"
+franchise = "Resident Evil"
+
+[[games]]
+app_id = 2050650
+name = "Resident Evil 4"
+franchise = "Resident Evil"
+
+[[games]]
+app_id = 1196590
+name = "Resident Evil Village"
+franchise = "Resident Evil"
+
+[[games]]
+app_id = 883710
+name = "Resident Evil 2"
+franchise = "Resident Evil"
+
+[[games]]
+app_id = 2246340
+name = "Monster Hunter Wilds"
+franchise = "Monster Hunter"
+
+[[games]]
+app_id = 1446780
+name = "Monster Hunter Rise"
+franchise = "Monster Hunter"
+
+[[games]]
+app_id = 582010
+name = "Monster Hunter: World"
+franchise = "Monster Hunter"
+
+[[games]]
+app_id = 1364780
+name = "Street Fighter 6"
+franchise = "Street Fighter"
+
+[[games]]
+app_id = 3357650
+name = "Pragmata"
+franchise = "Pragmata"
+
+[[games]]
+app_id = 2638890
+name = "Onimusha: Way of the Sword"
+franchise = "Onimusha"
+
+[[games]]
+app_id = 601150
+name = "Devil May Cry 5"
+franchise = "Devil May Cry"
+
+[[games]]
+app_id = 2054970
+name = "Dragon's Dogma 2"
+franchise = "Dragon's Dogma"
+
+[[games]]
+app_id = 742300
+name = "Mega Man 11"
+franchise = "Mega Man"
+
+[[games]]
+app_id = 787480
+name = "Phoenix Wright: Ace Attorney Trilogy"
+franchise = "Ace Attorney"

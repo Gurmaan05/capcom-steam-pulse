@@ -1,0 +1,41 @@
+{
+  "success": 1,
+  "results": {
+    "start_date": 1677628800,
+    "end_date": 1797033600,
+    "weeks": [],
+    "rollup_type": "month",
+    "rollups": [
+      {
+        "date": 1677628800,
+        "recommendations_up": 51234,
+        "recommendations_down": 2311
+      },
+      {
+        "date": 1680307200,
+        "recommendations_up": 18877,
+        "recommendations_down": 901
+      },
+      {
+        "date": 1682899200,
+        "recommendations_up": 9922,
+        "recommendations_down": 534
+      }
+    ],
+    "recent_events": [],
+    "recent": [
+      {
+        "date": 1796860800,
+        "recommendations_up": 120,
+        "recommendations_down": 9
+      },
+      {
+        "date": 1796947200,
+        "recommendations_up": 98,
+        "recommendations_down": 7
+      }
+    ],
+    "count_all_reviews": false,
+    "expand_graph": true
+  }
+}

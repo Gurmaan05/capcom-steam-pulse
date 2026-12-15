@@ -1,0 +1,35 @@
+name: Collect (hourly)
+
+on:
+  schedule:
+    # Every hour at :17. GitHub's scheduler is busiest at the top of the hour,
+    # when scheduled runs are most likely to be delayed or dropped.
+    - cron: "17 * * * *"
+  workflow_dispatch: # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Take an hourly snapshot
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python -m steampulse collect

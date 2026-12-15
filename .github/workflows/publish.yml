@@ -1,0 +1,49 @@
+name: Publish (daily)
+
+on:
+  schedule:
+    - cron: "43 8 * * *" # 08:43 UTC = 12:43 AM Pacific (1:43 AM during daylight saving time)
+  workflow_dispatch:
+
+permissions:
+  contents: write # commits the CSV exports and the report back to the repo
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run daily checks, export CSVs and write the report
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          # Optional. Leave these secrets unset to skip the Google Sheets sync.
+          GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: python -m steampulse publish
+
+      - name: Commit exports and report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/exports reports
+          if git diff --cached --quiet; then
+            echo "Nothing changed since the last export."
+            exit 0
+          fi
+          git commit -m "Daily data export ($(date -u +%Y-%m-%d))"
+          # if you pushed something while this ran, rebase onto it and try again
+          git push || (git pull --rebase && git push)

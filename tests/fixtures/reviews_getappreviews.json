@@ -1,0 +1,43 @@
+{
+  "response": {
+    "query_summary": {
+      "num_reviews": 1,
+      "review_score": 8,
+      "review_score_desc": "Very Positive",
+      "total_positive": 152340,
+      "total_negative": 21455,
+      "total_reviews": 173795
+    },
+    "reviews": [
+      {
+        "recommendationid": "201234567",
+        "language": "english",
+        "review": "Great hunts.",
+        "timestamp_created": 1796083200,
+        "timestamp_updated": 1796083200,
+        "voted_up": true,
+        "votes_up": 3,
+        "votes_funny": 0,
+        "weighted_vote_score": 0.51,
+        "comment_count": 0,
+        "steam_purchase": true,
+        "received_for_free": false,
+        "refunded": false,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "author": {
+          "steamid": "76561198000000000",
+          "num_reviews": 4,
+          "playtime_forever": 6000,
+          "playtime_last_two_weeks": 0,
+          "playtime_at_review": 3000,
+          "deck_playtime_at_review": 0,
+          "last_played": 1796083200
+        }
+      }
+    ],
+    "cursor": "AoJwzKz3+O8CdZ+N9AI=",
+    "day_range_used": 0,
+    "total_matching": 173795
+  }
+}
