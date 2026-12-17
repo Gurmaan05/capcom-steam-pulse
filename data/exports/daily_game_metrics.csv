@@ -1,15 +1,29 @@
 app_id,game,franchise,date_pt,avg_players,peak_players,low_players,hours_captured,avg_players_7d_rolling,total_reviews,pct_positive_all_time,new_reviews,new_positive,new_negative,pct_positive_new_reviews,max_discount_percent,lowest_price,on_sale_flag
-601150,Devil May Cry 5,Devil May Cry,2026-12-16,0,0,0,1,0,121143,96.2,,,,,0,29.99,0
-2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-16,3019,3019,3019,1,3019,79880,64.5,,,,,25,29.99,1
-742300,Mega Man 11,Mega Man,2026-12-16,0,0,0,1,0,4428,89.5,,,,,85,4.49,1
-1446780,Monster Hunter Rise,Monster Hunter,2026-12-16,0,0,0,1,0,82322,84.6,,,,,80,7.99,1
-2246340,Monster Hunter Wilds,Monster Hunter,2026-12-16,13639,13639,13639,1,13639,206337,53.8,,,,,25,29.99,1
-582010,Monster Hunter: World,Monster Hunter,2026-12-16,0,0,0,1,0,320401,89.3,,,,,74,7.79,1
-2638890,Onimusha: Way of the Sword,Onimusha,2026-12-16,0,0,0,1,0,18980,90.5,,,,,20,55.99,1
-787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-16,1321,1321,1321,1,1321,36485,97.6,,,,,75,7.49,1
-3357650,Pragmata,Pragmata,2026-12-16,0,0,0,1,0,37766,96.5,,,,,34,39.59,1
-883710,Resident Evil 2,Resident Evil,2026-12-16,2622,2622,2622,1,2622,162620,97.1,,,,,80,7.99,1
-2050650,Resident Evil 4,Resident Evil,2026-12-16,6350,6350,6350,1,6350,198442,97.4,,,,,75,9.99,1
-3764200,Resident Evil Requiem,Resident Evil,2026-12-16,0,0,0,1,0,120382,96.1,,,,,43,39.89,1
-1196590,Resident Evil Village,Resident Evil,2026-12-16,0,0,0,1,0,110654,95.8,,,,,75,9.99,1
-1364780,Street Fighter 6,Street Fighter,2026-12-16,5881,5881,5881,1,5881,52584,80.8,,,,,50,19.99,1
+601150,Devil May Cry 5,Devil May Cry,2026-12-16,324,648,0,2,324,121144,96.2,,,,,0,29.99,0
+601150,Devil May Cry 5,Devil May Cry,2026-12-17,1107,1107,1107,1,716,121144,96.2,0,0,0,,0,29.99,0
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-16,2928,3019,2836,2,2928,79882,64.5,,,,,25,29.99,1
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-17,4379,4379,4379,1,3654,79884,64.5,2,2,0,100.0,25,29.99,1
+742300,Mega Man 11,Mega Man,2026-12-16,21,41,0,2,21,4428,89.5,,,,,85,4.49,1
+742300,Mega Man 11,Mega Man,2026-12-17,61,61,61,1,41,4430,89.5,2,2,0,100.0,85,4.49,1
+1446780,Monster Hunter Rise,Monster Hunter,2026-12-16,2452,4903,0,2,2452,82327,84.6,,,,,80,7.99,1
+1446780,Monster Hunter Rise,Monster Hunter,2026-12-17,10361,10361,10361,1,6407,82338,84.6,11,8,3,72.7,80,7.99,1
+2246340,Monster Hunter Wilds,Monster Hunter,2026-12-16,15603,17566,13639,2,15603,206345,53.8,,,,,25,29.99,1
+2246340,Monster Hunter Wilds,Monster Hunter,2026-12-17,35950,35950,35950,1,25777,206362,53.8,17,16,1,94.1,25,29.99,1
+582010,Monster Hunter: World,Monster Hunter,2026-12-16,4668,9335,0,2,4668,320405,89.3,,,,,74,7.79,1
+582010,Monster Hunter: World,Monster Hunter,2026-12-17,19400,19400,19400,1,12034,320417,89.3,12,12,0,100.0,74,7.79,1
+2638890,Onimusha: Way of the Sword,Onimusha,2026-12-16,527,1053,0,2,527,18984,90.5,,,,,20,55.99,1
+2638890,Onimusha: Way of the Sword,Onimusha,2026-12-17,2100,2100,2100,1,1314,18984,90.5,0,0,0,,20,55.99,1
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-16,1567,1813,1321,2,1567,36489,97.6,,,,,75,7.49,1
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-17,2857,2857,2857,1,2212,36499,97.6,10,9,1,90.0,75,7.49,1
+3357650,Pragmata,Pragmata,2026-12-16,465,929,0,2,465,37773,96.5,,,,,34,39.59,1
+3357650,Pragmata,Pragmata,2026-12-17,1405,1405,1405,1,935,37785,96.5,12,10,2,83.3,34,39.59,1
+883710,Resident Evil 2,Resident Evil,2026-12-16,2618,2622,2613,2,2618,162640,97.1,,,,,80,7.99,1
+883710,Resident Evil 2,Resident Evil,2026-12-17,3976,3976,3976,1,3297,162656,97.1,16,17,-1,,80,7.99,1
+2050650,Resident Evil 4,Resident Evil,2026-12-16,6841,7331,6350,2,6841,198475,97.4,,,,,75,9.99,1
+2050650,Resident Evil 4,Resident Evil,2026-12-17,12412,12412,12412,1,9627,198512,97.4,37,36,1,97.3,75,9.99,1
+3764200,Resident Evil Requiem,Resident Evil,2026-12-16,2120,4239,0,2,2120,120405,96.1,,,,,43,39.89,1
+3764200,Resident Evil Requiem,Resident Evil,2026-12-17,5856,5856,5856,1,3988,120428,96.1,23,21,2,91.3,43,39.89,1
+1196590,Resident Evil Village,Resident Evil,2026-12-16,759,1518,0,2,759,110661,95.8,,,,,75,9.99,1
+1196590,Resident Evil Village,Resident Evil,2026-12-17,2545,2545,2545,1,1652,110673,95.8,12,11,1,91.7,75,9.99,1
+1364780,Street Fighter 6,Street Fighter,2026-12-16,7895,9908,5881,2,7895,52598,80.8,,,,,50,19.99,1
+1364780,Street Fighter 6,Street Fighter,2026-12-17,37763,37763,37763,1,22829,52622,80.8,24,10,14,41.7,50,19.99,1
