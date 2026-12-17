@@ -1,0 +1,782 @@
+app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_reviews,months_since_release
+601150,Devil May Cry 5,Devil May Cry,2019-03-01,7452,643,8095,92.1,8095,0
+601150,Devil May Cry 5,Devil May Cry,2019-04-01,569,58,627,90.7,8722,1
+601150,Devil May Cry 5,Devil May Cry,2019-05-01,234,39,273,85.7,8995,2
+601150,Devil May Cry 5,Devil May Cry,2019-06-01,1038,52,1090,95.2,10085,3
+601150,Devil May Cry 5,Devil May Cry,2019-07-01,904,37,941,96.1,11026,4
+601150,Devil May Cry 5,Devil May Cry,2019-08-01,104,10,114,91.2,11140,5
+601150,Devil May Cry 5,Devil May Cry,2019-09-01,156,14,170,91.8,11310,6
+601150,Devil May Cry 5,Devil May Cry,2019-10-01,267,17,284,94.0,11594,7
+601150,Devil May Cry 5,Devil May Cry,2019-11-01,2892,46,2938,98.4,14532,8
+601150,Devil May Cry 5,Devil May Cry,2019-12-01,2780,95,2875,96.7,17407,9
+601150,Devil May Cry 5,Devil May Cry,2020-01-01,1650,55,1705,96.8,19112,10
+601150,Devil May Cry 5,Devil May Cry,2020-02-01,1652,70,1722,95.9,20834,11
+601150,Devil May Cry 5,Devil May Cry,2020-03-01,848,37,885,95.8,21719,12
+601150,Devil May Cry 5,Devil May Cry,2020-04-01,574,23,597,96.1,22316,13
+601150,Devil May Cry 5,Devil May Cry,2020-05-01,844,42,886,95.3,23202,14
+601150,Devil May Cry 5,Devil May Cry,2020-06-01,626,25,651,96.2,23853,15
+601150,Devil May Cry 5,Devil May Cry,2020-07-01,1076,57,1133,95.0,24986,16
+601150,Devil May Cry 5,Devil May Cry,2020-08-01,507,34,541,93.7,25527,17
+601150,Devil May Cry 5,Devil May Cry,2020-09-01,916,349,1265,72.4,26792,18
+601150,Devil May Cry 5,Devil May Cry,2020-10-01,793,66,859,92.3,27651,19
+601150,Devil May Cry 5,Devil May Cry,2020-11-01,1251,76,1327,94.3,28978,20
+601150,Devil May Cry 5,Devil May Cry,2020-12-01,2111,101,2212,95.4,31190,21
+601150,Devil May Cry 5,Devil May Cry,2021-01-01,1358,43,1401,96.9,32591,22
+601150,Devil May Cry 5,Devil May Cry,2021-02-01,999,26,1025,97.5,33616,23
+601150,Devil May Cry 5,Devil May Cry,2021-03-01,735,21,756,97.2,34372,24
+601150,Devil May Cry 5,Devil May Cry,2021-04-01,1146,48,1194,96.0,35566,25
+601150,Devil May Cry 5,Devil May Cry,2021-05-01,1163,27,1190,97.7,36756,26
+601150,Devil May Cry 5,Devil May Cry,2021-06-01,951,32,983,96.7,37739,27
+601150,Devil May Cry 5,Devil May Cry,2021-07-01,1060,27,1087,97.5,38826,28
+601150,Devil May Cry 5,Devil May Cry,2021-08-01,685,20,705,97.2,39531,29
+601150,Devil May Cry 5,Devil May Cry,2021-09-01,1221,36,1257,97.1,40788,30
+601150,Devil May Cry 5,Devil May Cry,2021-10-01,610,26,636,95.9,41424,31
+601150,Devil May Cry 5,Devil May Cry,2021-11-01,818,29,847,96.6,42271,32
+601150,Devil May Cry 5,Devil May Cry,2021-12-01,762,26,788,96.7,43059,33
+601150,Devil May Cry 5,Devil May Cry,2022-01-01,701,36,737,95.1,43796,34
+601150,Devil May Cry 5,Devil May Cry,2022-02-01,580,15,595,97.5,44391,35
+601150,Devil May Cry 5,Devil May Cry,2022-03-01,944,50,994,95.0,45385,36
+601150,Devil May Cry 5,Devil May Cry,2022-04-01,544,15,559,97.3,45944,37
+601150,Devil May Cry 5,Devil May Cry,2022-05-01,1015,32,1047,96.9,46991,38
+601150,Devil May Cry 5,Devil May Cry,2022-06-01,2258,72,2330,96.9,49321,39
+601150,Devil May Cry 5,Devil May Cry,2022-07-01,2278,70,2348,97.0,51669,40
+601150,Devil May Cry 5,Devil May Cry,2022-08-01,1114,23,1137,98.0,52806,41
+601150,Devil May Cry 5,Devil May Cry,2022-09-01,1740,51,1791,97.2,54597,42
+601150,Devil May Cry 5,Devil May Cry,2022-10-01,1165,35,1200,97.1,55797,43
+601150,Devil May Cry 5,Devil May Cry,2022-11-01,2233,77,2310,96.7,58107,44
+601150,Devil May Cry 5,Devil May Cry,2022-12-01,1578,44,1622,97.3,59729,45
+601150,Devil May Cry 5,Devil May Cry,2023-01-01,2009,48,2057,97.7,61786,46
+601150,Devil May Cry 5,Devil May Cry,2023-02-01,1282,34,1316,97.4,63102,47
+601150,Devil May Cry 5,Devil May Cry,2023-03-01,2060,63,2123,97.0,65225,48
+601150,Devil May Cry 5,Devil May Cry,2023-04-01,1209,50,1259,96.0,66484,49
+601150,Devil May Cry 5,Devil May Cry,2023-05-01,1319,35,1354,97.4,67838,50
+601150,Devil May Cry 5,Devil May Cry,2023-06-01,1680,49,1729,97.2,69567,51
+601150,Devil May Cry 5,Devil May Cry,2023-07-01,2036,59,2095,97.2,71662,52
+601150,Devil May Cry 5,Devil May Cry,2023-08-01,1138,31,1169,97.3,72831,53
+601150,Devil May Cry 5,Devil May Cry,2023-09-01,1217,45,1262,96.4,74093,54
+601150,Devil May Cry 5,Devil May Cry,2023-10-01,987,27,1014,97.3,75107,55
+601150,Devil May Cry 5,Devil May Cry,2023-11-01,1469,39,1508,97.4,76615,56
+601150,Devil May Cry 5,Devil May Cry,2023-12-01,1792,42,1834,97.7,78449,57
+601150,Devil May Cry 5,Devil May Cry,2024-01-01,1454,166,1620,89.8,80069,58
+601150,Devil May Cry 5,Devil May Cry,2024-02-01,1037,42,1079,96.1,81148,59
+601150,Devil May Cry 5,Devil May Cry,2024-03-01,1816,84,1900,95.6,83048,60
+601150,Devil May Cry 5,Devil May Cry,2024-04-01,881,31,912,96.6,83960,61
+601150,Devil May Cry 5,Devil May Cry,2024-05-01,1090,32,1122,97.1,85082,62
+601150,Devil May Cry 5,Devil May Cry,2024-06-01,1473,58,1531,96.2,86613,63
+601150,Devil May Cry 5,Devil May Cry,2024-07-01,1583,44,1627,97.3,88240,64
+601150,Devil May Cry 5,Devil May Cry,2024-08-01,1235,45,1280,96.5,89520,65
+601150,Devil May Cry 5,Devil May Cry,2024-09-01,1034,31,1065,97.1,90585,66
+601150,Devil May Cry 5,Devil May Cry,2024-10-01,830,36,866,95.8,91451,67
+601150,Devil May Cry 5,Devil May Cry,2024-11-01,1002,26,1028,97.5,92479,68
+601150,Devil May Cry 5,Devil May Cry,2024-12-01,1213,36,1249,97.1,93728,69
+601150,Devil May Cry 5,Devil May Cry,2025-01-01,914,32,946,96.6,94674,70
+601150,Devil May Cry 5,Devil May Cry,2025-02-01,1067,38,1105,96.6,95779,71
+601150,Devil May Cry 5,Devil May Cry,2025-03-01,873,33,906,96.4,96685,72
+601150,Devil May Cry 5,Devil May Cry,2025-04-01,5153,159,5312,97.0,101997,73
+601150,Devil May Cry 5,Devil May Cry,2025-05-01,1937,55,1992,97.2,103989,74
+601150,Devil May Cry 5,Devil May Cry,2025-06-01,2777,91,2868,96.8,106857,75
+601150,Devil May Cry 5,Devil May Cry,2025-07-01,1754,66,1820,96.4,108677,76
+601150,Devil May Cry 5,Devil May Cry,2025-08-01,1429,66,1495,95.6,110172,77
+601150,Devil May Cry 5,Devil May Cry,2025-09-01,766,41,807,94.9,110979,78
+601150,Devil May Cry 5,Devil May Cry,2025-10-01,859,41,900,95.4,111879,79
+601150,Devil May Cry 5,Devil May Cry,2025-11-01,793,24,817,97.1,112696,80
+601150,Devil May Cry 5,Devil May Cry,2025-12-01,1070,36,1106,96.7,113802,81
+601150,Devil May Cry 5,Devil May Cry,2026-01-01,1061,56,1117,95.0,114919,82
+601150,Devil May Cry 5,Devil May Cry,2026-02-01,869,37,906,95.9,115825,83
+601150,Devil May Cry 5,Devil May Cry,2026-03-01,864,35,899,96.1,116724,84
+601150,Devil May Cry 5,Devil May Cry,2026-04-01,993,41,1034,96.0,117758,85
+601150,Devil May Cry 5,Devil May Cry,2026-05-01,2808,127,2935,95.7,120693,86
+601150,Devil May Cry 5,Devil May Cry,2026-06-01,1741,66,1807,96.3,122500,87
+601150,Devil May Cry 5,Devil May Cry,2026-07-01,2011,85,2096,95.9,124596,88
+601150,Devil May Cry 5,Devil May Cry,2026-08-01,1056,66,1122,94.1,125718,89
+601150,Devil May Cry 5,Devil May Cry,2026-09-01,951,54,1005,94.6,126723,90
+601150,Devil May Cry 5,Devil May Cry,2026-10-01,973,55,1028,94.6,127751,91
+601150,Devil May Cry 5,Devil May Cry,2026-11-01,678,52,730,92.9,128481,92
+601150,Devil May Cry 5,Devil May Cry,2026-12-01,365,19,384,95.1,128865,93
+2054970,Dragon's Dogma 2,Dragon's Dogma,2024-03-01,27643,22132,49775,55.5,49775,0
+2054970,Dragon's Dogma 2,Dragon's Dogma,2024-04-01,7577,3657,11234,67.4,61009,1
+2054970,Dragon's Dogma 2,Dragon's Dogma,2024-05-01,1131,750,1881,60.1,62890,2
+2054970,Dragon's Dogma 2,Dragon's Dogma,2024-06-01,527,468,995,53.0,63885,3
+2054970,Dragon's Dogma 2,Dragon's Dogma,2024-07-01,618,474,1092,56.6,64977,4
+2054970,Dragon's Dogma 2,Dragon's Dogma,2024-08-01,302,251,553,54.6,65530,5
+2054970,Dragon's Dogma 2,Dragon's Dogma,2024-09-01,606,457,1063,57.0,66593,6
+2054970,Dragon's Dogma 2,Dragon's Dogma,2024-10-01,562,273,835,67.3,67428,7
+2054970,Dragon's Dogma 2,Dragon's Dogma,2024-11-01,1218,362,1580,77.1,69008,8
+2054970,Dragon's Dogma 2,Dragon's Dogma,2024-12-01,887,314,1201,73.9,70209,9
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-01-01,504,227,731,68.9,70940,10
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-02-01,402,237,639,62.9,71579,11
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-03-01,427,183,610,70.0,72189,12
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-04-01,239,127,366,65.3,72555,13
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-05-01,255,138,393,64.9,72948,14
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-06-01,399,308,707,56.4,73655,15
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-07-01,305,175,480,63.5,74135,16
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-08-01,321,196,517,62.1,74652,17
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-09-01,191,118,309,61.8,74961,18
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-10-01,258,133,391,66.0,75352,19
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-11-01,266,139,405,65.7,75757,20
+2054970,Dragon's Dogma 2,Dragon's Dogma,2025-12-01,294,169,463,63.5,76220,21
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-01-01,347,170,517,67.1,76737,22
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-02-01,310,124,434,71.4,77171,23
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-03-01,313,158,471,66.5,77642,24
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-04-01,258,137,395,65.3,78037,25
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-05-01,217,117,334,65.0,78371,26
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-06-01,460,198,658,69.9,79029,27
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-07-01,319,105,424,75.2,79453,28
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-08-01,304,121,425,71.5,79878,29
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-09-01,806,271,1077,74.8,80955,30
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-10-01,1629,416,2045,79.7,83000,31
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-11-01,701,154,855,82.0,83855,32
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-01,258,89,347,74.4,84202,33
+742300,Mega Man 11,Mega Man,2018-10-01,727,65,792,91.8,792,0
+742300,Mega Man 11,Mega Man,2018-11-01,264,7,271,97.4,1063,1
+742300,Mega Man 11,Mega Man,2018-12-01,52,3,55,94.5,1118,2
+742300,Mega Man 11,Mega Man,2019-01-01,29,4,33,87.9,1151,3
+742300,Mega Man 11,Mega Man,2019-02-01,38,4,42,90.5,1193,4
+742300,Mega Man 11,Mega Man,2019-03-01,16,1,17,94.1,1210,5
+742300,Mega Man 11,Mega Man,2019-04-01,31,4,35,88.6,1245,6
+742300,Mega Man 11,Mega Man,2019-05-01,23,6,29,79.3,1274,7
+742300,Mega Man 11,Mega Man,2019-06-01,40,6,46,87.0,1320,8
+742300,Mega Man 11,Mega Man,2019-07-01,39,3,42,92.9,1362,9
+742300,Mega Man 11,Mega Man,2019-08-01,9,1,10,90.0,1372,10
+742300,Mega Man 11,Mega Man,2019-09-01,15,4,19,78.9,1391,11
+742300,Mega Man 11,Mega Man,2019-10-01,17,0,17,100.0,1408,12
+742300,Mega Man 11,Mega Man,2019-11-01,52,1,53,98.1,1461,13
+742300,Mega Man 11,Mega Man,2019-12-01,65,7,72,90.3,1533,14
+742300,Mega Man 11,Mega Man,2020-01-01,51,3,54,94.4,1587,15
+742300,Mega Man 11,Mega Man,2020-02-01,54,11,65,83.1,1652,16
+742300,Mega Man 11,Mega Man,2020-03-01,40,8,48,83.3,1700,17
+742300,Mega Man 11,Mega Man,2020-04-01,30,3,33,90.9,1733,18
+742300,Mega Man 11,Mega Man,2020-05-01,44,7,51,86.3,1784,19
+742300,Mega Man 11,Mega Man,2020-06-01,51,3,54,94.4,1838,20
+742300,Mega Man 11,Mega Man,2020-07-01,64,5,69,92.8,1907,21
+742300,Mega Man 11,Mega Man,2020-08-01,21,5,26,80.8,1933,22
+742300,Mega Man 11,Mega Man,2020-09-01,19,0,19,100.0,1952,23
+742300,Mega Man 11,Mega Man,2020-10-01,36,7,43,83.7,1995,24
+742300,Mega Man 11,Mega Man,2020-11-01,43,4,47,91.5,2042,25
+742300,Mega Man 11,Mega Man,2020-12-01,51,9,60,85.0,2102,26
+742300,Mega Man 11,Mega Man,2021-01-01,37,3,40,92.5,2142,27
+742300,Mega Man 11,Mega Man,2021-02-01,25,1,26,96.2,2168,28
+742300,Mega Man 11,Mega Man,2021-03-01,8,1,9,88.9,2177,29
+742300,Mega Man 11,Mega Man,2021-04-01,45,4,49,91.8,2226,30
+742300,Mega Man 11,Mega Man,2021-05-01,36,6,42,85.7,2268,31
+742300,Mega Man 11,Mega Man,2021-06-01,29,3,32,90.6,2300,32
+742300,Mega Man 11,Mega Man,2021-07-01,45,5,50,90.0,2350,33
+742300,Mega Man 11,Mega Man,2021-08-01,20,1,21,95.2,2371,34
+742300,Mega Man 11,Mega Man,2021-09-01,19,1,20,95.0,2391,35
+742300,Mega Man 11,Mega Man,2021-10-01,13,0,13,100.0,2404,36
+742300,Mega Man 11,Mega Man,2021-11-01,33,3,36,91.7,2440,37
+742300,Mega Man 11,Mega Man,2021-12-01,35,2,37,94.6,2477,38
+742300,Mega Man 11,Mega Man,2022-01-01,38,0,38,100.0,2515,39
+742300,Mega Man 11,Mega Man,2022-02-01,22,1,23,95.7,2538,40
+742300,Mega Man 11,Mega Man,2022-03-01,16,2,18,88.9,2556,41
+742300,Mega Man 11,Mega Man,2022-04-01,20,2,22,90.9,2578,42
+742300,Mega Man 11,Mega Man,2022-05-01,37,1,38,97.4,2616,43
+742300,Mega Man 11,Mega Man,2022-06-01,50,12,62,80.6,2678,44
+742300,Mega Man 11,Mega Man,2022-07-01,53,2,55,96.4,2733,45
+742300,Mega Man 11,Mega Man,2022-08-01,20,3,23,87.0,2756,46
+742300,Mega Man 11,Mega Man,2022-09-01,25,4,29,86.2,2785,47
+742300,Mega Man 11,Mega Man,2022-10-01,17,2,19,89.5,2804,48
+742300,Mega Man 11,Mega Man,2022-11-01,26,1,27,96.3,2831,49
+742300,Mega Man 11,Mega Man,2022-12-01,44,8,52,84.6,2883,50
+742300,Mega Man 11,Mega Man,2023-01-01,41,6,47,87.2,2930,51
+742300,Mega Man 11,Mega Man,2023-02-01,18,4,22,81.8,2952,52
+742300,Mega Man 11,Mega Man,2023-03-01,50,9,59,84.7,3011,53
+742300,Mega Man 11,Mega Man,2023-04-01,29,3,32,90.6,3043,54
+742300,Mega Man 11,Mega Man,2023-05-01,40,4,44,90.9,3087,55
+742300,Mega Man 11,Mega Man,2023-06-01,34,3,37,91.9,3124,56
+742300,Mega Man 11,Mega Man,2023-07-01,30,5,35,85.7,3159,57
+742300,Mega Man 11,Mega Man,2023-08-01,36,7,43,83.7,3202,58
+742300,Mega Man 11,Mega Man,2023-09-01,21,3,24,87.5,3226,59
+742300,Mega Man 11,Mega Man,2023-10-01,26,4,30,86.7,3256,60
+742300,Mega Man 11,Mega Man,2023-11-01,26,5,31,83.9,3287,61
+742300,Mega Man 11,Mega Man,2023-12-01,30,4,34,88.2,3321,62
+742300,Mega Man 11,Mega Man,2024-01-01,22,25,47,46.8,3368,63
+742300,Mega Man 11,Mega Man,2024-02-01,19,2,21,90.5,3389,64
+742300,Mega Man 11,Mega Man,2024-03-01,24,10,34,70.6,3423,65
+742300,Mega Man 11,Mega Man,2024-04-01,21,5,26,80.8,3449,66
+742300,Mega Man 11,Mega Man,2024-05-01,22,2,24,91.7,3473,67
+742300,Mega Man 11,Mega Man,2024-06-01,31,3,34,91.2,3507,68
+742300,Mega Man 11,Mega Man,2024-07-01,19,3,22,86.4,3529,69
+742300,Mega Man 11,Mega Man,2024-08-01,21,4,25,84.0,3554,70
+742300,Mega Man 11,Mega Man,2024-09-01,26,3,29,89.7,3583,71
+742300,Mega Man 11,Mega Man,2024-10-01,18,3,21,85.7,3604,72
+742300,Mega Man 11,Mega Man,2024-11-01,14,1,15,93.3,3619,73
+742300,Mega Man 11,Mega Man,2024-12-01,22,6,28,78.6,3647,74
+742300,Mega Man 11,Mega Man,2025-01-01,24,0,24,100.0,3671,75
+742300,Mega Man 11,Mega Man,2025-02-01,12,1,13,92.3,3684,76
+742300,Mega Man 11,Mega Man,2025-03-01,22,3,25,88.0,3709,77
+742300,Mega Man 11,Mega Man,2025-04-01,17,2,19,89.5,3728,78
+742300,Mega Man 11,Mega Man,2025-05-01,22,2,24,91.7,3752,79
+742300,Mega Man 11,Mega Man,2025-06-01,27,9,36,75.0,3788,80
+742300,Mega Man 11,Mega Man,2025-07-01,17,5,22,77.3,3810,81
+742300,Mega Man 11,Mega Man,2025-08-01,22,2,24,91.7,3834,82
+742300,Mega Man 11,Mega Man,2025-09-01,17,1,18,94.4,3852,83
+742300,Mega Man 11,Mega Man,2025-10-01,17,0,17,100.0,3869,84
+742300,Mega Man 11,Mega Man,2025-11-01,30,2,32,93.8,3901,85
+742300,Mega Man 11,Mega Man,2025-12-01,179,38,217,82.5,4118,86
+742300,Mega Man 11,Mega Man,2026-01-01,93,19,112,83.0,4230,87
+742300,Mega Man 11,Mega Man,2026-02-01,49,5,54,90.7,4284,88
+742300,Mega Man 11,Mega Man,2026-03-01,42,5,47,89.4,4331,89
+742300,Mega Man 11,Mega Man,2026-04-01,28,5,33,84.8,4364,90
+742300,Mega Man 11,Mega Man,2026-05-01,26,3,29,89.7,4393,91
+742300,Mega Man 11,Mega Man,2026-06-01,29,6,35,82.9,4428,92
+742300,Mega Man 11,Mega Man,2026-07-01,18,7,25,72.0,4453,93
+742300,Mega Man 11,Mega Man,2026-08-01,60,5,65,92.3,4518,94
+742300,Mega Man 11,Mega Man,2026-09-01,79,15,94,84.0,4612,95
+742300,Mega Man 11,Mega Man,2026-10-01,35,4,39,89.7,4651,96
+742300,Mega Man 11,Mega Man,2026-11-01,22,5,27,81.5,4678,97
+742300,Mega Man 11,Mega Man,2026-12-01,29,7,36,80.6,4714,98
+1446780,Monster Hunter Rise,Monster Hunter,2022-01-01,10641,1724,12365,86.1,12365,0
+1446780,Monster Hunter Rise,Monster Hunter,2022-02-01,2728,377,3105,87.9,15470,1
+1446780,Monster Hunter Rise,Monster Hunter,2022-03-01,1465,263,1728,84.8,17198,2
+1446780,Monster Hunter Rise,Monster Hunter,2022-04-01,797,151,948,84.1,18146,3
+1446780,Monster Hunter Rise,Monster Hunter,2022-05-01,1938,387,2325,83.4,20471,4
+1446780,Monster Hunter Rise,Monster Hunter,2022-06-01,2996,541,3537,84.7,24008,5
+1446780,Monster Hunter Rise,Monster Hunter,2022-07-01,4640,943,5583,83.1,29591,6
+1446780,Monster Hunter Rise,Monster Hunter,2022-08-01,2334,422,2756,84.7,32347,7
+1446780,Monster Hunter Rise,Monster Hunter,2022-09-01,1059,209,1268,83.5,33615,8
+1446780,Monster Hunter Rise,Monster Hunter,2022-10-01,1036,271,1307,79.3,34922,9
+1446780,Monster Hunter Rise,Monster Hunter,2022-11-01,4476,445,4921,91.0,39843,10
+1446780,Monster Hunter Rise,Monster Hunter,2022-12-01,1405,270,1675,83.9,41518,11
+1446780,Monster Hunter Rise,Monster Hunter,2023-01-01,1433,261,1694,84.6,43212,12
+1446780,Monster Hunter Rise,Monster Hunter,2023-02-01,1024,264,1288,79.5,44500,13
+1446780,Monster Hunter Rise,Monster Hunter,2023-03-01,1465,287,1752,83.6,46252,14
+1446780,Monster Hunter Rise,Monster Hunter,2023-04-01,1046,220,1266,82.6,47518,15
+1446780,Monster Hunter Rise,Monster Hunter,2023-05-01,811,123,934,86.8,48452,16
+1446780,Monster Hunter Rise,Monster Hunter,2023-06-01,859,211,1070,80.3,49522,17
+1446780,Monster Hunter Rise,Monster Hunter,2023-07-01,1033,162,1195,86.4,50717,18
+1446780,Monster Hunter Rise,Monster Hunter,2023-08-01,625,100,725,86.2,51442,19
+1446780,Monster Hunter Rise,Monster Hunter,2023-09-01,745,117,862,86.4,52304,20
+1446780,Monster Hunter Rise,Monster Hunter,2023-10-01,660,89,749,88.1,53053,21
+1446780,Monster Hunter Rise,Monster Hunter,2023-11-01,1168,149,1317,88.7,54370,22
+1446780,Monster Hunter Rise,Monster Hunter,2023-12-01,1109,201,1310,84.7,55680,23
+1446780,Monster Hunter Rise,Monster Hunter,2024-01-01,1089,3301,4390,24.8,60070,24
+1446780,Monster Hunter Rise,Monster Hunter,2024-02-01,457,429,886,51.6,60956,25
+1446780,Monster Hunter Rise,Monster Hunter,2024-03-01,1030,321,1351,76.2,62307,26
+1446780,Monster Hunter Rise,Monster Hunter,2024-04-01,821,188,1009,81.4,63316,27
+1446780,Monster Hunter Rise,Monster Hunter,2024-05-01,725,124,849,85.4,64165,28
+1446780,Monster Hunter Rise,Monster Hunter,2024-06-01,1022,190,1212,84.3,65377,29
+1446780,Monster Hunter Rise,Monster Hunter,2024-07-01,761,117,878,86.7,66255,30
+1446780,Monster Hunter Rise,Monster Hunter,2024-08-01,909,163,1072,84.8,67327,31
+1446780,Monster Hunter Rise,Monster Hunter,2024-09-01,683,153,836,81.7,68163,32
+1446780,Monster Hunter Rise,Monster Hunter,2024-10-01,723,127,850,85.1,69013,33
+1446780,Monster Hunter Rise,Monster Hunter,2024-11-01,911,165,1076,84.7,70089,34
+1446780,Monster Hunter Rise,Monster Hunter,2024-12-01,753,114,867,86.9,70956,35
+1446780,Monster Hunter Rise,Monster Hunter,2025-01-01,612,90,702,87.2,71658,36
+1446780,Monster Hunter Rise,Monster Hunter,2025-02-01,808,117,925,87.4,72583,37
+1446780,Monster Hunter Rise,Monster Hunter,2025-03-01,710,119,829,85.6,73412,38
+1446780,Monster Hunter Rise,Monster Hunter,2025-04-01,504,61,565,89.2,73977,39
+1446780,Monster Hunter Rise,Monster Hunter,2025-05-01,585,87,672,87.1,74649,40
+1446780,Monster Hunter Rise,Monster Hunter,2025-06-01,654,79,733,89.2,75382,41
+1446780,Monster Hunter Rise,Monster Hunter,2025-07-01,633,86,719,88.0,76101,42
+1446780,Monster Hunter Rise,Monster Hunter,2025-08-01,550,80,630,87.3,76731,43
+1446780,Monster Hunter Rise,Monster Hunter,2025-09-01,335,88,423,79.2,77154,44
+1446780,Monster Hunter Rise,Monster Hunter,2025-10-01,362,82,444,81.5,77598,45
+1446780,Monster Hunter Rise,Monster Hunter,2025-11-01,445,59,504,88.3,78102,46
+1446780,Monster Hunter Rise,Monster Hunter,2025-12-01,695,84,779,89.2,78881,47
+1446780,Monster Hunter Rise,Monster Hunter,2026-01-01,651,73,724,89.9,79605,48
+1446780,Monster Hunter Rise,Monster Hunter,2026-02-01,548,61,609,90.0,80214,49
+1446780,Monster Hunter Rise,Monster Hunter,2026-03-01,435,45,480,90.6,80694,50
+1446780,Monster Hunter Rise,Monster Hunter,2026-04-01,742,91,833,89.1,81527,51
+1446780,Monster Hunter Rise,Monster Hunter,2026-05-01,409,42,451,90.7,81978,52
+1446780,Monster Hunter Rise,Monster Hunter,2026-06-01,905,122,1027,88.1,83005,53
+1446780,Monster Hunter Rise,Monster Hunter,2026-07-01,719,90,809,88.9,83814,54
+1446780,Monster Hunter Rise,Monster Hunter,2026-08-01,511,63,574,89.0,84388,55
+1446780,Monster Hunter Rise,Monster Hunter,2026-09-01,588,87,675,87.1,85063,56
+1446780,Monster Hunter Rise,Monster Hunter,2026-10-01,1268,166,1434,88.4,86497,57
+1446780,Monster Hunter Rise,Monster Hunter,2026-11-01,483,61,544,88.8,87041,58
+1446780,Monster Hunter Rise,Monster Hunter,2026-12-01,337,45,382,88.2,87423,59
+2246340,Monster Hunter Wilds,Monster Hunter,2025-02-01,46587,31786,78373,59.4,78373,0
+2246340,Monster Hunter Wilds,Monster Hunter,2025-03-01,27771,13434,41205,67.4,119578,1
+2246340,Monster Hunter Wilds,Monster Hunter,2025-04-01,6633,4015,10648,62.3,130226,2
+2246340,Monster Hunter Wilds,Monster Hunter,2025-05-01,2349,3732,6081,38.6,136307,3
+2246340,Monster Hunter Wilds,Monster Hunter,2025-06-01,2220,16019,18239,12.2,154546,4
+2246340,Monster Hunter Wilds,Monster Hunter,2025-07-01,1783,9825,11608,15.4,166154,5
+2246340,Monster Hunter Wilds,Monster Hunter,2025-08-01,1758,4063,5821,30.2,171975,6
+2246340,Monster Hunter Wilds,Monster Hunter,2025-09-01,911,3135,4046,22.5,176021,7
+2246340,Monster Hunter Wilds,Monster Hunter,2025-10-01,1488,3042,4530,32.8,180551,8
+2246340,Monster Hunter Wilds,Monster Hunter,2025-11-01,2624,1231,3855,68.1,184406,9
+2246340,Monster Hunter Wilds,Monster Hunter,2025-12-01,1763,2248,4011,44.0,188417,10
+2246340,Monster Hunter Wilds,Monster Hunter,2026-01-01,1927,1222,3149,61.2,191566,11
+2246340,Monster Hunter Wilds,Monster Hunter,2026-02-01,2355,965,3320,70.9,194886,12
+2246340,Monster Hunter Wilds,Monster Hunter,2026-03-01,1145,551,1696,67.5,196582,13
+2246340,Monster Hunter Wilds,Monster Hunter,2026-04-01,1076,577,1653,65.1,198235,14
+2246340,Monster Hunter Wilds,Monster Hunter,2026-05-01,649,395,1044,62.2,199279,15
+2246340,Monster Hunter Wilds,Monster Hunter,2026-06-01,1802,961,2763,65.2,202042,16
+2246340,Monster Hunter Wilds,Monster Hunter,2026-07-01,1796,965,2761,65.0,204803,17
+2246340,Monster Hunter Wilds,Monster Hunter,2026-08-01,933,621,1554,60.0,206357,18
+2246340,Monster Hunter Wilds,Monster Hunter,2026-09-01,1645,642,2287,71.9,208644,19
+2246340,Monster Hunter Wilds,Monster Hunter,2026-10-01,1614,575,2189,73.7,210833,20
+2246340,Monster Hunter Wilds,Monster Hunter,2026-11-01,1475,238,1713,86.1,212546,21
+2246340,Monster Hunter Wilds,Monster Hunter,2026-12-01,799,289,1088,73.4,213634,22
+582010,Monster Hunter: World,Monster Hunter,2018-08-01,18032,12059,30091,59.9,30091,0
+582010,Monster Hunter: World,Monster Hunter,2018-09-01,3791,824,4615,82.1,34706,1
+582010,Monster Hunter: World,Monster Hunter,2018-10-01,2369,767,3136,75.5,37842,2
+582010,Monster Hunter: World,Monster Hunter,2018-11-01,10182,938,11120,91.6,48962,3
+582010,Monster Hunter: World,Monster Hunter,2018-12-01,2031,495,2526,80.4,51488,4
+582010,Monster Hunter: World,Monster Hunter,2019-01-01,1976,483,2459,80.4,53947,5
+582010,Monster Hunter: World,Monster Hunter,2019-02-01,1405,270,1675,83.9,55622,6
+582010,Monster Hunter: World,Monster Hunter,2019-03-01,781,134,915,85.4,56537,7
+582010,Monster Hunter: World,Monster Hunter,2019-04-01,952,161,1113,85.5,57650,8
+582010,Monster Hunter: World,Monster Hunter,2019-05-01,935,147,1082,86.4,58732,9
+582010,Monster Hunter: World,Monster Hunter,2019-06-01,4513,203,4716,95.7,63448,10
+582010,Monster Hunter: World,Monster Hunter,2019-07-01,6763,451,7214,93.7,70662,11
+582010,Monster Hunter: World,Monster Hunter,2019-08-01,1144,281,1425,80.3,72087,12
+582010,Monster Hunter: World,Monster Hunter,2019-09-01,1383,322,1705,81.1,73792,13
+582010,Monster Hunter: World,Monster Hunter,2019-10-01,2799,231,3030,92.4,76822,14
+582010,Monster Hunter: World,Monster Hunter,2019-11-01,10163,319,10482,97.0,87304,15
+582010,Monster Hunter: World,Monster Hunter,2019-12-01,9593,450,10043,95.5,97347,16
+582010,Monster Hunter: World,Monster Hunter,2020-01-01,15058,2501,17559,85.8,114906,17
+582010,Monster Hunter: World,Monster Hunter,2020-02-01,10517,1191,11708,89.8,126614,18
+582010,Monster Hunter: World,Monster Hunter,2020-03-01,7592,1012,8604,88.2,135218,19
+582010,Monster Hunter: World,Monster Hunter,2020-04-01,5220,538,5758,90.7,140976,20
+582010,Monster Hunter: World,Monster Hunter,2020-05-01,4370,443,4813,90.8,145789,21
+582010,Monster Hunter: World,Monster Hunter,2020-06-01,2987,281,3268,91.4,149057,22
+582010,Monster Hunter: World,Monster Hunter,2020-07-01,5411,514,5925,91.3,154982,23
+582010,Monster Hunter: World,Monster Hunter,2020-08-01,3070,251,3321,92.4,158303,24
+582010,Monster Hunter: World,Monster Hunter,2020-09-01,2818,200,3018,93.4,161321,25
+582010,Monster Hunter: World,Monster Hunter,2020-10-01,4108,391,4499,91.3,165820,26
+582010,Monster Hunter: World,Monster Hunter,2020-11-01,4653,234,4887,95.2,170707,27
+582010,Monster Hunter: World,Monster Hunter,2020-12-01,4788,2590,7378,64.9,178085,28
+582010,Monster Hunter: World,Monster Hunter,2021-01-01,3700,279,3979,93.0,182064,29
+582010,Monster Hunter: World,Monster Hunter,2021-02-01,2643,198,2841,93.0,184905,30
+582010,Monster Hunter: World,Monster Hunter,2021-03-01,2393,152,2545,94.0,187450,31
+582010,Monster Hunter: World,Monster Hunter,2021-04-01,2865,210,3075,93.2,190525,32
+582010,Monster Hunter: World,Monster Hunter,2021-05-01,2472,201,2673,92.5,193198,33
+582010,Monster Hunter: World,Monster Hunter,2021-06-01,2526,232,2758,91.6,195956,34
+582010,Monster Hunter: World,Monster Hunter,2021-07-01,2988,299,3287,90.9,199243,35
+582010,Monster Hunter: World,Monster Hunter,2021-08-01,2845,237,3082,92.3,202325,36
+582010,Monster Hunter: World,Monster Hunter,2021-09-01,1789,132,1921,93.1,204246,37
+582010,Monster Hunter: World,Monster Hunter,2021-10-01,2026,176,2202,92.0,206448,38
+582010,Monster Hunter: World,Monster Hunter,2021-11-01,2213,148,2361,93.7,208809,39
+582010,Monster Hunter: World,Monster Hunter,2021-12-01,2381,148,2529,94.1,211338,40
+582010,Monster Hunter: World,Monster Hunter,2022-01-01,2321,185,2506,92.6,213844,41
+582010,Monster Hunter: World,Monster Hunter,2022-02-01,1318,88,1406,93.7,215250,42
+582010,Monster Hunter: World,Monster Hunter,2022-03-01,1623,148,1771,91.6,217021,43
+582010,Monster Hunter: World,Monster Hunter,2022-04-01,1197,89,1286,93.1,218307,44
+582010,Monster Hunter: World,Monster Hunter,2022-05-01,1789,169,1958,91.4,220265,45
+582010,Monster Hunter: World,Monster Hunter,2022-06-01,1647,131,1778,92.6,222043,46
+582010,Monster Hunter: World,Monster Hunter,2022-07-01,1643,143,1786,92.0,223829,47
+582010,Monster Hunter: World,Monster Hunter,2022-08-01,1533,124,1657,92.5,225486,48
+582010,Monster Hunter: World,Monster Hunter,2022-09-01,1096,94,1190,92.1,226676,49
+582010,Monster Hunter: World,Monster Hunter,2022-10-01,1017,90,1107,91.9,227783,50
+582010,Monster Hunter: World,Monster Hunter,2022-11-01,1703,120,1823,93.4,229606,51
+582010,Monster Hunter: World,Monster Hunter,2022-12-01,1319,111,1430,92.2,231036,52
+582010,Monster Hunter: World,Monster Hunter,2023-01-01,1797,137,1934,92.9,232970,53
+582010,Monster Hunter: World,Monster Hunter,2023-02-01,1331,100,1431,93.0,234401,54
+582010,Monster Hunter: World,Monster Hunter,2023-03-01,1850,162,2012,91.9,236413,55
+582010,Monster Hunter: World,Monster Hunter,2023-04-01,1196,101,1297,92.2,237710,56
+582010,Monster Hunter: World,Monster Hunter,2023-05-01,1114,88,1202,92.7,238912,57
+582010,Monster Hunter: World,Monster Hunter,2023-06-01,1331,114,1445,92.1,240357,58
+582010,Monster Hunter: World,Monster Hunter,2023-07-01,1544,115,1659,93.1,242016,59
+582010,Monster Hunter: World,Monster Hunter,2023-08-01,1232,86,1318,93.5,243334,60
+582010,Monster Hunter: World,Monster Hunter,2023-09-01,1371,97,1468,93.4,244802,61
+582010,Monster Hunter: World,Monster Hunter,2023-10-01,1514,143,1657,91.4,246459,62
+582010,Monster Hunter: World,Monster Hunter,2023-11-01,2954,150,3104,95.2,249563,63
+582010,Monster Hunter: World,Monster Hunter,2023-12-01,5062,423,5485,92.3,255048,64
+582010,Monster Hunter: World,Monster Hunter,2024-01-01,6715,982,7697,87.2,262745,65
+582010,Monster Hunter: World,Monster Hunter,2024-02-01,2829,275,3104,91.1,265849,66
+582010,Monster Hunter: World,Monster Hunter,2024-03-01,4576,488,5064,90.4,270913,67
+582010,Monster Hunter: World,Monster Hunter,2024-04-01,2860,279,3139,91.1,274052,68
+582010,Monster Hunter: World,Monster Hunter,2024-05-01,2175,213,2388,91.1,276440,69
+582010,Monster Hunter: World,Monster Hunter,2024-06-01,3907,390,4297,90.9,280737,70
+582010,Monster Hunter: World,Monster Hunter,2024-07-01,2742,250,2992,91.6,283729,71
+582010,Monster Hunter: World,Monster Hunter,2024-08-01,3139,268,3407,92.1,287136,72
+582010,Monster Hunter: World,Monster Hunter,2024-09-01,2691,291,2982,90.2,290118,73
+582010,Monster Hunter: World,Monster Hunter,2024-10-01,3227,382,3609,89.4,293727,74
+582010,Monster Hunter: World,Monster Hunter,2024-11-01,3959,356,4315,91.7,298042,75
+582010,Monster Hunter: World,Monster Hunter,2024-12-01,2831,258,3089,91.6,301131,76
+582010,Monster Hunter: World,Monster Hunter,2025-01-01,2163,194,2357,91.8,303488,77
+582010,Monster Hunter: World,Monster Hunter,2025-02-01,2766,255,3021,91.6,306509,78
+582010,Monster Hunter: World,Monster Hunter,2025-03-01,2354,231,2585,91.1,309094,79
+582010,Monster Hunter: World,Monster Hunter,2025-04-01,1373,156,1529,89.8,310623,80
+582010,Monster Hunter: World,Monster Hunter,2025-05-01,1604,193,1797,89.3,312420,81
+582010,Monster Hunter: World,Monster Hunter,2025-06-01,1817,210,2027,89.6,314447,82
+582010,Monster Hunter: World,Monster Hunter,2025-07-01,1549,176,1725,89.8,316172,83
+582010,Monster Hunter: World,Monster Hunter,2025-08-01,1341,168,1509,88.9,317681,84
+582010,Monster Hunter: World,Monster Hunter,2025-09-01,929,152,1081,85.9,318762,85
+582010,Monster Hunter: World,Monster Hunter,2025-10-01,1060,164,1224,86.6,319986,86
+582010,Monster Hunter: World,Monster Hunter,2025-11-01,1267,126,1393,91.0,321379,87
+582010,Monster Hunter: World,Monster Hunter,2025-12-01,1353,137,1490,90.8,322869,88
+582010,Monster Hunter: World,Monster Hunter,2026-01-01,1192,131,1323,90.1,324192,89
+582010,Monster Hunter: World,Monster Hunter,2026-02-01,983,129,1112,88.4,325304,90
+582010,Monster Hunter: World,Monster Hunter,2026-03-01,876,100,976,89.8,326280,91
+582010,Monster Hunter: World,Monster Hunter,2026-04-01,1778,255,2033,87.5,328313,92
+582010,Monster Hunter: World,Monster Hunter,2026-05-01,963,97,1060,90.8,329373,93
+582010,Monster Hunter: World,Monster Hunter,2026-06-01,1921,254,2175,88.3,331548,94
+582010,Monster Hunter: World,Monster Hunter,2026-07-01,1762,208,1970,89.4,333518,95
+582010,Monster Hunter: World,Monster Hunter,2026-08-01,1233,116,1349,91.4,334867,96
+582010,Monster Hunter: World,Monster Hunter,2026-09-01,1341,153,1494,89.8,336361,97
+582010,Monster Hunter: World,Monster Hunter,2026-10-01,1434,171,1605,89.3,337966,98
+582010,Monster Hunter: World,Monster Hunter,2026-11-01,846,90,936,90.4,338902,99
+582010,Monster Hunter: World,Monster Hunter,2026-12-01,609,74,683,89.2,339585,100
+2638890,Onimusha: Way of the Sword,Onimusha,2026-09-01,13349,1536,14885,89.7,14885,0
+2638890,Onimusha: Way of the Sword,Onimusha,2026-10-01,2320,228,2548,91.1,17433,1
+2638890,Onimusha: Way of the Sword,Onimusha,2026-11-01,1383,137,1520,91.0,18953,2
+2638890,Onimusha: Way of the Sword,Onimusha,2026-12-01,265,53,318,83.3,19271,3
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-04-01,288,4,292,98.6,292,0
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-05-01,59,2,61,96.7,353,1
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-06-01,160,2,162,98.8,515,2
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-07-01,182,2,184,98.9,699,3
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-08-01,387,40,427,90.6,1126,4
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-09-01,156,6,162,96.3,1288,5
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-10-01,113,3,116,97.4,1404,6
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-11-01,566,5,571,99.1,1975,7
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-12-01,424,1,425,99.8,2400,8
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-01-01,349,2,351,99.4,2751,9
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-02-01,826,14,840,98.3,3591,10
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-03-01,542,10,552,98.2,4143,11
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-04-01,250,4,254,98.4,4397,12
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-05-01,564,14,578,97.6,4975,13
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-06-01,340,9,349,97.4,5324,14
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-07-01,525,10,535,98.1,5859,15
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-08-01,267,3,270,98.9,6129,16
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-09-01,462,9,471,98.1,6600,17
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-10-01,262,8,270,97.0,6870,18
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-11-01,289,7,296,97.6,7166,19
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2020-12-01,438,11,449,97.6,7615,20
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-01-01,435,14,449,96.9,8064,21
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-02-01,400,8,408,98.0,8472,22
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-03-01,242,7,249,97.2,8721,23
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-04-01,190,8,198,96.0,8919,24
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-05-01,217,4,221,98.2,9140,25
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-06-01,204,6,210,97.1,9350,26
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-07-01,237,10,247,96.0,9597,27
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-08-01,260,3,263,98.9,9860,28
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-09-01,171,5,176,97.2,10036,29
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-10-01,309,10,319,96.9,10355,30
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-11-01,229,2,231,99.1,10586,31
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2021-12-01,315,6,321,98.1,10907,32
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-01-01,424,9,433,97.9,11340,33
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-02-01,490,15,505,97.0,11845,34
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-03-01,273,5,278,98.2,12123,35
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-04-01,211,5,216,97.7,12339,36
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-05-01,419,17,436,96.1,12775,37
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-06-01,291,9,300,97.0,13075,38
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-07-01,387,9,396,97.7,13471,39
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-08-01,331,10,341,97.1,13812,40
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-09-01,259,8,267,97.0,14079,41
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-10-01,208,8,216,96.3,14295,42
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-11-01,326,15,341,95.6,14636,43
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2022-12-01,355,11,366,97.0,15002,44
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-01-01,396,14,410,96.6,15412,45
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-02-01,244,14,258,94.6,15670,46
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-03-01,351,10,361,97.2,16031,47
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-04-01,208,6,214,97.2,16245,48
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-05-01,225,10,235,95.7,16480,49
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-06-01,654,17,671,97.5,17151,50
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-07-01,770,17,787,97.8,17938,51
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-08-01,612,15,627,97.6,18565,52
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-09-01,450,6,456,98.7,19021,53
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-10-01,468,12,480,97.5,19501,54
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-11-01,723,19,742,97.4,20243,55
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2023-12-01,728,15,743,98.0,20986,56
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-01-01,1156,36,1192,97.0,22178,57
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-02-01,624,15,639,97.7,22817,58
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-03-01,1030,28,1058,97.4,23875,59
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-04-01,543,13,556,97.7,24431,60
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-05-01,591,23,614,96.3,25045,61
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-06-01,779,13,792,98.4,25837,62
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-07-01,683,12,695,98.3,26532,63
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-08-01,682,15,697,97.8,27229,64
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-09-01,485,16,501,96.8,27730,65
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-10-01,545,11,556,98.0,28286,66
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-11-01,500,11,511,97.8,28797,67
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2024-12-01,495,7,502,98.6,29299,68
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-01-01,442,9,451,98.0,29750,69
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-02-01,439,22,461,95.2,30211,70
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-03-01,410,9,419,97.9,30630,71
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-04-01,290,8,298,97.3,30928,72
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-05-01,309,16,325,95.1,31253,73
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-06-01,471,16,487,96.7,31740,74
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-07-01,437,17,454,96.3,32194,75
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-08-01,479,15,494,97.0,32688,76
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-09-01,286,16,302,94.7,32990,77
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-10-01,352,8,360,97.8,33350,78
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-11-01,487,15,502,97.0,33852,79
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2025-12-01,537,17,554,96.9,34406,80
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-01-01,424,6,430,98.6,34836,81
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-02-01,410,16,426,96.2,35262,82
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-03-01,308,11,319,96.6,35581,83
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-04-01,383,19,402,95.3,35983,84
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-05-01,274,6,280,97.9,36263,85
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-06-01,389,8,397,98.0,36660,86
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-07-01,433,13,446,97.1,37106,87
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-08-01,333,12,345,96.5,37451,88
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-09-01,302,16,318,95.0,37769,89
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-10-01,304,13,317,95.9,38086,90
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-11-01,215,12,227,94.7,38313,91
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-01,265,8,273,97.1,38586,92
+3357650,Pragmata,Pragmata,2026-04-01,20805,716,21521,96.7,21521,0
+3357650,Pragmata,Pragmata,2026-05-01,7662,321,7983,96.0,29504,1
+3357650,Pragmata,Pragmata,2026-06-01,1549,88,1637,94.6,31141,2
+3357650,Pragmata,Pragmata,2026-07-01,950,44,994,95.6,32135,3
+3357650,Pragmata,Pragmata,2026-08-01,550,38,588,93.5,32723,4
+3357650,Pragmata,Pragmata,2026-09-01,1063,75,1138,93.4,33861,5
+3357650,Pragmata,Pragmata,2026-10-01,1048,65,1113,94.2,34974,6
+3357650,Pragmata,Pragmata,2026-11-01,2913,34,2947,98.8,37921,7
+3357650,Pragmata,Pragmata,2026-12-01,513,43,556,92.3,38477,8
+883710,Resident Evil 2,Resident Evil,2019-01-01,7497,280,7777,96.4,7777,0
+883710,Resident Evil 2,Resident Evil,2019-02-01,4067,174,4241,95.9,12018,1
+883710,Resident Evil 2,Resident Evil,2019-03-01,782,40,822,95.1,12840,2
+883710,Resident Evil 2,Resident Evil,2019-04-01,437,30,467,93.6,13307,3
+883710,Resident Evil 2,Resident Evil,2019-05-01,446,28,474,94.1,13781,4
+883710,Resident Evil 2,Resident Evil,2019-06-01,957,18,975,98.2,14756,5
+883710,Resident Evil 2,Resident Evil,2019-07-01,947,24,971,97.5,15727,6
+883710,Resident Evil 2,Resident Evil,2019-08-01,164,8,172,95.3,15899,7
+883710,Resident Evil 2,Resident Evil,2019-09-01,190,11,201,94.5,16100,8
+883710,Resident Evil 2,Resident Evil,2019-10-01,303,11,314,96.5,16414,9
+883710,Resident Evil 2,Resident Evil,2019-11-01,4951,54,5005,98.9,21419,10
+883710,Resident Evil 2,Resident Evil,2019-12-01,6217,127,6344,98.0,27763,11
+883710,Resident Evil 2,Resident Evil,2020-01-01,3480,77,3557,97.8,31320,12
+883710,Resident Evil 2,Resident Evil,2020-02-01,3102,78,3180,97.5,34500,13
+883710,Resident Evil 2,Resident Evil,2020-03-01,2816,58,2874,98.0,37374,14
+883710,Resident Evil 2,Resident Evil,2020-04-01,3975,102,4077,97.5,41451,15
+883710,Resident Evil 2,Resident Evil,2020-05-01,1531,42,1573,97.3,43024,16
+883710,Resident Evil 2,Resident Evil,2020-06-01,1455,37,1492,97.5,44516,17
+883710,Resident Evil 2,Resident Evil,2020-07-01,1109,37,1146,96.8,45662,18
+883710,Resident Evil 2,Resident Evil,2020-08-01,615,19,634,97.0,46296,19
+883710,Resident Evil 2,Resident Evil,2020-09-01,872,41,913,95.5,47209,20
+883710,Resident Evil 2,Resident Evil,2020-10-01,767,20,787,97.5,47996,21
+883710,Resident Evil 2,Resident Evil,2020-11-01,1427,37,1464,97.5,49460,22
+883710,Resident Evil 2,Resident Evil,2020-12-01,1448,61,1509,96.0,50969,23
+883710,Resident Evil 2,Resident Evil,2021-01-01,1936,86,2022,95.7,52991,24
+883710,Resident Evil 2,Resident Evil,2021-02-01,1413,37,1450,97.4,54441,25
+883710,Resident Evil 2,Resident Evil,2021-03-01,734,30,764,96.1,55205,26
+883710,Resident Evil 2,Resident Evil,2021-04-01,1542,46,1588,97.1,56793,27
+883710,Resident Evil 2,Resident Evil,2021-05-01,1382,35,1417,97.5,58210,28
+883710,Resident Evil 2,Resident Evil,2021-06-01,1061,38,1099,96.5,59309,29
+883710,Resident Evil 2,Resident Evil,2021-07-01,2162,52,2214,97.7,61523,30
+883710,Resident Evil 2,Resident Evil,2021-08-01,851,33,884,96.3,62407,31
+883710,Resident Evil 2,Resident Evil,2021-09-01,585,9,594,98.5,63001,32
+883710,Resident Evil 2,Resident Evil,2021-10-01,977,36,1013,96.4,64014,33
+883710,Resident Evil 2,Resident Evil,2021-11-01,1289,24,1313,98.2,65327,34
+883710,Resident Evil 2,Resident Evil,2021-12-01,1162,20,1182,98.3,66509,35
+883710,Resident Evil 2,Resident Evil,2022-01-01,1251,32,1283,97.5,67792,36
+883710,Resident Evil 2,Resident Evil,2022-02-01,796,31,827,96.3,68619,37
+883710,Resident Evil 2,Resident Evil,2022-03-01,861,47,908,94.8,69527,38
+883710,Resident Evil 2,Resident Evil,2022-04-01,598,19,617,96.9,70144,39
+883710,Resident Evil 2,Resident Evil,2022-05-01,680,24,704,96.6,70848,40
+883710,Resident Evil 2,Resident Evil,2022-06-01,1642,211,1853,88.6,72701,41
+883710,Resident Evil 2,Resident Evil,2022-07-01,1421,49,1470,96.7,74171,42
+883710,Resident Evil 2,Resident Evil,2022-08-01,696,35,731,95.2,74902,43
+883710,Resident Evil 2,Resident Evil,2022-09-01,1087,35,1122,96.9,76024,44
+883710,Resident Evil 2,Resident Evil,2022-10-01,1200,49,1249,96.1,77273,45
+883710,Resident Evil 2,Resident Evil,2022-11-01,1619,61,1680,96.4,78953,46
+883710,Resident Evil 2,Resident Evil,2022-12-01,1615,61,1676,96.4,80629,47
+883710,Resident Evil 2,Resident Evil,2023-01-01,1826,77,1903,96.0,82532,48
+883710,Resident Evil 2,Resident Evil,2023-02-01,1060,39,1099,96.5,83631,49
+883710,Resident Evil 2,Resident Evil,2023-03-01,3047,86,3133,97.3,86764,50
+883710,Resident Evil 2,Resident Evil,2023-04-01,2365,69,2434,97.2,89198,51
+883710,Resident Evil 2,Resident Evil,2023-05-01,2314,50,2364,97.9,91562,52
+883710,Resident Evil 2,Resident Evil,2023-06-01,1750,56,1806,96.9,93368,53
+883710,Resident Evil 2,Resident Evil,2023-07-01,1835,59,1894,96.9,95262,54
+883710,Resident Evil 2,Resident Evil,2023-08-01,1382,35,1417,97.5,96679,55
+883710,Resident Evil 2,Resident Evil,2023-09-01,1186,48,1234,96.1,97913,56
+883710,Resident Evil 2,Resident Evil,2023-10-01,1058,25,1083,97.7,98996,57
+883710,Resident Evil 2,Resident Evil,2023-11-01,1565,55,1620,96.6,100616,58
+883710,Resident Evil 2,Resident Evil,2023-12-01,1583,60,1643,96.3,102259,59
+883710,Resident Evil 2,Resident Evil,2024-01-01,1515,289,1804,84.0,104063,60
+883710,Resident Evil 2,Resident Evil,2024-02-01,1023,34,1057,96.8,105120,61
+883710,Resident Evil 2,Resident Evil,2024-03-01,1804,56,1860,97.0,106980,62
+883710,Resident Evil 2,Resident Evil,2024-04-01,1187,36,1223,97.1,108203,63
+883710,Resident Evil 2,Resident Evil,2024-05-01,895,31,926,96.7,109129,64
+883710,Resident Evil 2,Resident Evil,2024-06-01,1278,52,1330,96.1,110459,65
+883710,Resident Evil 2,Resident Evil,2024-07-01,1397,46,1443,96.8,111902,66
+883710,Resident Evil 2,Resident Evil,2024-08-01,1063,36,1099,96.7,113001,67
+883710,Resident Evil 2,Resident Evil,2024-09-01,960,31,991,96.9,113992,68
+883710,Resident Evil 2,Resident Evil,2024-10-01,972,38,1010,96.2,115002,69
+883710,Resident Evil 2,Resident Evil,2024-11-01,1340,56,1396,96.0,116398,70
+883710,Resident Evil 2,Resident Evil,2024-12-01,1444,47,1491,96.8,117889,71
+883710,Resident Evil 2,Resident Evil,2025-01-01,1210,40,1250,96.8,119139,72
+883710,Resident Evil 2,Resident Evil,2025-02-01,1352,47,1399,96.6,120538,73
+883710,Resident Evil 2,Resident Evil,2025-03-01,1280,43,1323,96.7,121861,74
+883710,Resident Evil 2,Resident Evil,2025-04-01,915,38,953,96.0,122814,75
+883710,Resident Evil 2,Resident Evil,2025-05-01,1236,38,1274,97.0,124088,76
+883710,Resident Evil 2,Resident Evil,2025-06-01,2259,79,2338,96.6,126426,77
+883710,Resident Evil 2,Resident Evil,2025-07-01,1820,59,1879,96.9,128305,78
+883710,Resident Evil 2,Resident Evil,2025-08-01,1427,55,1482,96.3,129787,79
+883710,Resident Evil 2,Resident Evil,2025-09-01,1017,38,1055,96.4,130842,80
+883710,Resident Evil 2,Resident Evil,2025-10-01,1133,28,1161,97.6,132003,81
+883710,Resident Evil 2,Resident Evil,2025-11-01,1323,49,1372,96.4,133375,82
+883710,Resident Evil 2,Resident Evil,2025-12-01,1667,62,1729,96.4,135104,83
+883710,Resident Evil 2,Resident Evil,2026-01-01,2029,81,2110,96.2,137214,84
+883710,Resident Evil 2,Resident Evil,2026-02-01,3104,124,3228,96.2,140442,85
+883710,Resident Evil 2,Resident Evil,2026-03-01,6562,178,6740,97.4,147182,86
+883710,Resident Evil 2,Resident Evil,2026-04-01,6007,195,6202,96.9,153384,87
+883710,Resident Evil 2,Resident Evil,2026-05-01,1884,78,1962,96.0,155346,88
+883710,Resident Evil 2,Resident Evil,2026-06-01,3805,144,3949,96.4,159295,89
+883710,Resident Evil 2,Resident Evil,2026-07-01,2936,93,3029,96.9,162324,90
+883710,Resident Evil 2,Resident Evil,2026-08-01,1923,69,1992,96.5,164316,91
+883710,Resident Evil 2,Resident Evil,2026-09-01,2159,76,2235,96.6,166551,92
+883710,Resident Evil 2,Resident Evil,2026-10-01,2851,114,2965,96.2,169516,93
+883710,Resident Evil 2,Resident Evil,2026-11-01,1970,85,2055,95.9,171571,94
+883710,Resident Evil 2,Resident Evil,2026-12-01,998,39,1037,96.2,172608,95
+2050650,Resident Evil 4,Resident Evil,2023-03-01,26973,817,27790,97.1,27790,0
+2050650,Resident Evil 4,Resident Evil,2023-04-01,19839,627,20466,96.9,48256,1
+2050650,Resident Evil 4,Resident Evil,2023-05-01,3565,116,3681,96.8,51937,2
+2050650,Resident Evil 4,Resident Evil,2023-06-01,1623,33,1656,98.0,53593,3
+2050650,Resident Evil 4,Resident Evil,2023-07-01,1378,39,1417,97.2,55010,4
+2050650,Resident Evil 4,Resident Evil,2023-08-01,1107,29,1136,97.4,56146,5
+2050650,Resident Evil 4,Resident Evil,2023-09-01,4476,146,4622,96.8,60768,6
+2050650,Resident Evil 4,Resident Evil,2023-10-01,2884,76,2960,97.4,63728,7
+2050650,Resident Evil 4,Resident Evil,2023-11-01,8933,109,9042,98.8,72770,8
+2050650,Resident Evil 4,Resident Evil,2023-12-01,4094,118,4212,97.2,76982,9
+2050650,Resident Evil 4,Resident Evil,2024-01-01,3514,286,3800,92.5,80782,10
+2050650,Resident Evil 4,Resident Evil,2024-02-01,2173,88,2261,96.1,83043,11
+2050650,Resident Evil 4,Resident Evil,2024-03-01,2759,77,2836,97.3,85879,12
+2050650,Resident Evil 4,Resident Evil,2024-04-01,1933,53,1986,97.3,87865,13
+2050650,Resident Evil 4,Resident Evil,2024-05-01,1451,35,1486,97.6,89351,14
+2050650,Resident Evil 4,Resident Evil,2024-06-01,1879,51,1930,97.4,91281,15
+2050650,Resident Evil 4,Resident Evil,2024-07-01,2171,48,2219,97.8,93500,16
+2050650,Resident Evil 4,Resident Evil,2024-08-01,1605,57,1662,96.6,95162,17
+2050650,Resident Evil 4,Resident Evil,2024-09-01,1536,49,1585,96.9,96747,18
+2050650,Resident Evil 4,Resident Evil,2024-10-01,1550,54,1604,96.6,98351,19
+2050650,Resident Evil 4,Resident Evil,2024-11-01,4049,120,4169,97.1,102520,20
+2050650,Resident Evil 4,Resident Evil,2024-12-01,4176,104,4280,97.6,106800,21
+2050650,Resident Evil 4,Resident Evil,2025-01-01,3342,92,3434,97.3,110234,22
+2050650,Resident Evil 4,Resident Evil,2025-02-01,3020,82,3102,97.4,113336,23
+2050650,Resident Evil 4,Resident Evil,2025-03-01,3037,69,3106,97.8,116442,24
+2050650,Resident Evil 4,Resident Evil,2025-04-01,2248,57,2305,97.5,118747,25
+2050650,Resident Evil 4,Resident Evil,2025-05-01,2869,78,2947,97.4,121694,26
+2050650,Resident Evil 4,Resident Evil,2025-06-01,3940,120,4060,97.0,125754,27
+2050650,Resident Evil 4,Resident Evil,2025-07-01,3453,85,3538,97.6,129292,28
+2050650,Resident Evil 4,Resident Evil,2025-08-01,2698,68,2766,97.5,132058,29
+2050650,Resident Evil 4,Resident Evil,2025-09-01,1817,51,1868,97.3,133926,30
+2050650,Resident Evil 4,Resident Evil,2025-10-01,2164,54,2218,97.6,136144,31
+2050650,Resident Evil 4,Resident Evil,2025-11-01,2306,67,2373,97.2,138517,32
+2050650,Resident Evil 4,Resident Evil,2025-12-01,4259,105,4364,97.6,142881,33
+2050650,Resident Evil 4,Resident Evil,2026-01-01,4680,127,4807,97.4,147688,34
+2050650,Resident Evil 4,Resident Evil,2026-02-01,5529,1123,6652,83.1,154340,35
+2050650,Resident Evil 4,Resident Evil,2026-03-01,6995,187,7182,97.4,161522,36
+2050650,Resident Evil 4,Resident Evil,2026-04-01,8758,288,9046,96.8,170568,37
+2050650,Resident Evil 4,Resident Evil,2026-05-01,3258,98,3356,97.1,173924,38
+2050650,Resident Evil 4,Resident Evil,2026-06-01,8069,208,8277,97.5,182201,39
+2050650,Resident Evil 4,Resident Evil,2026-07-01,6364,141,6505,97.8,188706,40
+2050650,Resident Evil 4,Resident Evil,2026-08-01,4067,107,4174,97.4,192880,41
+2050650,Resident Evil 4,Resident Evil,2026-09-01,4042,105,4147,97.5,197027,42
+2050650,Resident Evil 4,Resident Evil,2026-10-01,4811,136,4947,97.3,201974,43
+2050650,Resident Evil 4,Resident Evil,2026-11-01,3595,97,3692,97.4,205666,44
+2050650,Resident Evil 4,Resident Evil,2026-12-01,1874,48,1922,97.5,207588,45
+3764200,Resident Evil Requiem,Resident Evil,2026-02-01,54918,2330,57248,95.9,57248,0
+3764200,Resident Evil Requiem,Resident Evil,2026-03-01,32929,1482,34411,95.7,91659,1
+3764200,Resident Evil Requiem,Resident Evil,2026-04-01,5562,299,5861,94.9,97520,2
+3764200,Resident Evil Requiem,Resident Evil,2026-05-01,3345,236,3581,93.4,101101,3
+3764200,Resident Evil Requiem,Resident Evil,2026-06-01,3141,206,3347,93.8,104448,4
+3764200,Resident Evil Requiem,Resident Evil,2026-07-01,2440,135,2575,94.8,107023,5
+3764200,Resident Evil Requiem,Resident Evil,2026-08-01,1140,68,1208,94.4,108231,6
+3764200,Resident Evil Requiem,Resident Evil,2026-09-01,1738,104,1842,94.4,110073,7
+3764200,Resident Evil Requiem,Resident Evil,2026-10-01,2403,122,2525,95.2,112598,8
+3764200,Resident Evil Requiem,Resident Evil,2026-11-01,9497,104,9601,98.9,122199,9
+3764200,Resident Evil Requiem,Resident Evil,2026-12-01,1224,80,1304,93.9,123503,10
+1196590,Resident Evil Village,Resident Evil,2021-05-01,29690,1290,30980,95.8,30980,0
+1196590,Resident Evil Village,Resident Evil,2021-06-01,3543,187,3730,95.0,34710,1
+1196590,Resident Evil Village,Resident Evil,2021-07-01,1524,177,1701,89.6,36411,2
+1196590,Resident Evil Village,Resident Evil,2021-08-01,1033,61,1094,94.4,37505,3
+1196590,Resident Evil Village,Resident Evil,2021-09-01,597,34,631,94.6,38136,4
+1196590,Resident Evil Village,Resident Evil,2021-10-01,1035,57,1092,94.8,39228,5
+1196590,Resident Evil Village,Resident Evil,2021-11-01,4874,78,4952,98.4,44180,6
+1196590,Resident Evil Village,Resident Evil,2021-12-01,1883,75,1958,96.2,46138,7
+1196590,Resident Evil Village,Resident Evil,2022-01-01,1691,81,1772,95.4,47910,8
+1196590,Resident Evil Village,Resident Evil,2022-02-01,1104,56,1160,95.2,49070,9
+1196590,Resident Evil Village,Resident Evil,2022-03-01,995,56,1051,94.7,50121,10
+1196590,Resident Evil Village,Resident Evil,2022-04-01,671,26,697,96.3,50818,11
+1196590,Resident Evil Village,Resident Evil,2022-05-01,695,25,720,96.5,51538,12
+1196590,Resident Evil Village,Resident Evil,2022-06-01,1258,68,1326,94.9,52864,13
+1196590,Resident Evil Village,Resident Evil,2022-07-01,986,36,1022,96.5,53886,14
+1196590,Resident Evil Village,Resident Evil,2022-08-01,574,33,607,94.6,54493,15
+1196590,Resident Evil Village,Resident Evil,2022-09-01,605,24,629,96.2,55122,16
+1196590,Resident Evil Village,Resident Evil,2022-10-01,1228,174,1402,87.6,56524,17
+1196590,Resident Evil Village,Resident Evil,2022-11-01,1522,89,1611,94.5,58135,18
+1196590,Resident Evil Village,Resident Evil,2022-12-01,1362,93,1455,93.6,59590,19
+1196590,Resident Evil Village,Resident Evil,2023-01-01,1276,72,1348,94.7,60938,20
+1196590,Resident Evil Village,Resident Evil,2023-02-01,751,36,787,95.4,61725,21
+1196590,Resident Evil Village,Resident Evil,2023-03-01,1615,99,1714,94.2,63439,22
+1196590,Resident Evil Village,Resident Evil,2023-04-01,1052,63,1115,94.3,64554,23
+1196590,Resident Evil Village,Resident Evil,2023-05-01,1007,54,1061,94.9,65615,24
+1196590,Resident Evil Village,Resident Evil,2023-06-01,811,45,856,94.7,66471,25
+1196590,Resident Evil Village,Resident Evil,2023-07-01,910,40,950,95.8,67421,26
+1196590,Resident Evil Village,Resident Evil,2023-08-01,618,28,646,95.7,68067,27
+1196590,Resident Evil Village,Resident Evil,2023-09-01,569,26,595,95.6,68662,28
+1196590,Resident Evil Village,Resident Evil,2023-10-01,534,31,565,94.5,69227,29
+1196590,Resident Evil Village,Resident Evil,2023-11-01,1193,58,1251,95.4,70478,30
+1196590,Resident Evil Village,Resident Evil,2023-12-01,1045,54,1099,95.1,71577,31
+1196590,Resident Evil Village,Resident Evil,2024-01-01,943,162,1105,85.3,72682,32
+1196590,Resident Evil Village,Resident Evil,2024-02-01,557,39,596,93.5,73278,33
+1196590,Resident Evil Village,Resident Evil,2024-03-01,1085,62,1147,94.6,74425,34
+1196590,Resident Evil Village,Resident Evil,2024-04-01,756,43,799,94.6,75224,35
+1196590,Resident Evil Village,Resident Evil,2024-05-01,572,40,612,93.5,75836,36
+1196590,Resident Evil Village,Resident Evil,2024-06-01,872,52,924,94.4,76760,37
+1196590,Resident Evil Village,Resident Evil,2024-07-01,974,53,1027,94.8,77787,38
+1196590,Resident Evil Village,Resident Evil,2024-08-01,689,37,726,94.9,78513,39
+1196590,Resident Evil Village,Resident Evil,2024-09-01,644,27,671,96.0,79184,40
+1196590,Resident Evil Village,Resident Evil,2024-10-01,548,33,581,94.3,79765,41
+1196590,Resident Evil Village,Resident Evil,2024-11-01,868,47,915,94.9,80680,42
+1196590,Resident Evil Village,Resident Evil,2024-12-01,918,38,956,96.0,81636,43
+1196590,Resident Evil Village,Resident Evil,2025-01-01,741,41,782,94.8,82418,44
+1196590,Resident Evil Village,Resident Evil,2025-02-01,765,37,802,95.4,83220,45
+1196590,Resident Evil Village,Resident Evil,2025-03-01,749,37,786,95.3,84006,46
+1196590,Resident Evil Village,Resident Evil,2025-04-01,545,30,575,94.8,84581,47
+1196590,Resident Evil Village,Resident Evil,2025-05-01,780,58,838,93.1,85419,48
+1196590,Resident Evil Village,Resident Evil,2025-06-01,2913,184,3097,94.1,88516,49
+1196590,Resident Evil Village,Resident Evil,2025-07-01,1886,93,1979,95.3,90495,50
+1196590,Resident Evil Village,Resident Evil,2025-08-01,1542,76,1618,95.3,92113,51
+1196590,Resident Evil Village,Resident Evil,2025-09-01,990,56,1046,94.6,93159,52
+1196590,Resident Evil Village,Resident Evil,2025-10-01,1098,78,1176,93.4,94335,53
+1196590,Resident Evil Village,Resident Evil,2025-11-01,1323,65,1388,95.3,95723,54
+1196590,Resident Evil Village,Resident Evil,2025-12-01,1376,76,1452,94.8,97175,55
+1196590,Resident Evil Village,Resident Evil,2026-01-01,1679,74,1753,95.8,98928,56
+1196590,Resident Evil Village,Resident Evil,2026-02-01,2149,121,2270,94.7,101198,57
+1196590,Resident Evil Village,Resident Evil,2026-03-01,2492,122,2614,95.3,103812,58
+1196590,Resident Evil Village,Resident Evil,2026-04-01,2807,147,2954,95.0,106766,59
+1196590,Resident Evil Village,Resident Evil,2026-05-01,1132,50,1182,95.8,107948,60
+1196590,Resident Evil Village,Resident Evil,2026-06-01,1779,74,1853,96.0,109801,61
+1196590,Resident Evil Village,Resident Evil,2026-07-01,1660,75,1735,95.7,111536,62
+1196590,Resident Evil Village,Resident Evil,2026-08-01,1104,45,1149,96.1,112685,63
+1196590,Resident Evil Village,Resident Evil,2026-09-01,1100,56,1156,95.2,113841,64
+1196590,Resident Evil Village,Resident Evil,2026-10-01,1339,69,1408,95.1,115249,65
+1196590,Resident Evil Village,Resident Evil,2026-11-01,2040,49,2089,97.7,117338,66
+1196590,Resident Evil Village,Resident Evil,2026-12-01,572,26,598,95.7,117936,67
+1364780,Street Fighter 6,Street Fighter,2023-06-01,8848,1068,9916,89.2,9916,0
+1364780,Street Fighter 6,Street Fighter,2023-07-01,2521,390,2911,86.6,12827,1
+1364780,Street Fighter 6,Street Fighter,2023-08-01,1351,287,1638,82.5,14465,2
+1364780,Street Fighter 6,Street Fighter,2023-09-01,1053,178,1231,85.5,15696,3
+1364780,Street Fighter 6,Street Fighter,2023-10-01,733,134,867,84.5,16563,4
+1364780,Street Fighter 6,Street Fighter,2023-11-01,2499,174,2673,93.5,19236,5
+1364780,Street Fighter 6,Street Fighter,2023-12-01,1159,419,1578,73.4,20814,6
+1364780,Street Fighter 6,Street Fighter,2024-01-01,839,345,1184,70.9,21998,7
+1364780,Street Fighter 6,Street Fighter,2024-02-01,600,134,734,81.7,22732,8
+1364780,Street Fighter 6,Street Fighter,2024-03-01,925,179,1104,83.8,23836,9
+1364780,Street Fighter 6,Street Fighter,2024-04-01,571,161,732,78.0,24568,10
+1364780,Street Fighter 6,Street Fighter,2024-05-01,782,251,1033,75.7,25601,11
+1364780,Street Fighter 6,Street Fighter,2024-06-01,1529,364,1893,80.8,27494,12
+1364780,Street Fighter 6,Street Fighter,2024-07-01,1162,311,1473,78.9,28967,13
+1364780,Street Fighter 6,Street Fighter,2024-08-01,758,152,910,83.3,29877,14
+1364780,Street Fighter 6,Street Fighter,2024-09-01,850,192,1042,81.6,30919,15
+1364780,Street Fighter 6,Street Fighter,2024-10-01,605,166,771,78.5,31690,16
+1364780,Street Fighter 6,Street Fighter,2024-11-01,654,184,838,78.0,32528,17
+1364780,Street Fighter 6,Street Fighter,2024-12-01,719,195,914,78.7,33442,18
+1364780,Street Fighter 6,Street Fighter,2025-01-01,520,152,672,77.4,34114,19
+1364780,Street Fighter 6,Street Fighter,2025-02-01,756,212,968,78.1,35082,20
+1364780,Street Fighter 6,Street Fighter,2025-03-01,637,193,830,76.7,35912,21
+1364780,Street Fighter 6,Street Fighter,2025-04-01,490,162,652,75.2,36564,22
+1364780,Street Fighter 6,Street Fighter,2025-05-01,522,191,713,73.2,37277,23
+1364780,Street Fighter 6,Street Fighter,2025-06-01,746,248,994,75.1,38271,24
+1364780,Street Fighter 6,Street Fighter,2025-07-01,628,221,849,74.0,39120,25
+1364780,Street Fighter 6,Street Fighter,2025-08-01,1216,294,1510,80.5,40630,26
+1364780,Street Fighter 6,Street Fighter,2025-09-01,918,270,1188,77.3,41818,27
+1364780,Street Fighter 6,Street Fighter,2025-10-01,925,250,1175,78.7,42993,28
+1364780,Street Fighter 6,Street Fighter,2025-11-01,866,215,1081,80.1,44074,29
+1364780,Street Fighter 6,Street Fighter,2025-12-01,908,254,1162,78.1,45236,30
+1364780,Street Fighter 6,Street Fighter,2026-01-01,713,204,917,77.8,46153,31
+1364780,Street Fighter 6,Street Fighter,2026-02-01,610,192,802,76.1,46955,32
+1364780,Street Fighter 6,Street Fighter,2026-03-01,563,327,890,63.3,47845,33
+1364780,Street Fighter 6,Street Fighter,2026-04-01,533,181,714,74.6,48559,34
+1364780,Street Fighter 6,Street Fighter,2026-05-01,598,227,825,72.5,49384,35
+1364780,Street Fighter 6,Street Fighter,2026-06-01,838,431,1269,66.0,50653,36
+1364780,Street Fighter 6,Street Fighter,2026-07-01,674,226,900,74.9,51553,37
+1364780,Street Fighter 6,Street Fighter,2026-08-01,635,345,980,64.8,52533,38
+1364780,Street Fighter 6,Street Fighter,2026-09-01,450,203,653,68.9,53186,39
+1364780,Street Fighter 6,Street Fighter,2026-10-01,804,501,1305,61.6,54491,40
+1364780,Street Fighter 6,Street Fighter,2026-11-01,804,239,1043,77.1,55534,41
+1364780,Street Fighter 6,Street Fighter,2026-12-01,207,107,314,65.9,55848,42

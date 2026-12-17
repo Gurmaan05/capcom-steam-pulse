@@ -1,0 +1,15 @@
+app_id,game,franchise,date_pt,avg_players,peak_players,low_players,hours_captured,avg_players_7d_rolling,total_reviews,pct_positive_all_time,new_reviews,new_positive,new_negative,pct_positive_new_reviews,max_discount_percent,lowest_price,on_sale_flag
+601150,Devil May Cry 5,Devil May Cry,2026-12-16,0,0,0,1,0,121143,96.2,,,,,0,29.99,0
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-16,3019,3019,3019,1,3019,79880,64.5,,,,,25,29.99,1
+742300,Mega Man 11,Mega Man,2026-12-16,0,0,0,1,0,4428,89.5,,,,,85,4.49,1
+1446780,Monster Hunter Rise,Monster Hunter,2026-12-16,0,0,0,1,0,82322,84.6,,,,,80,7.99,1
+2246340,Monster Hunter Wilds,Monster Hunter,2026-12-16,13639,13639,13639,1,13639,206337,53.8,,,,,25,29.99,1
+582010,Monster Hunter: World,Monster Hunter,2026-12-16,0,0,0,1,0,320401,89.3,,,,,74,7.79,1
+2638890,Onimusha: Way of the Sword,Onimusha,2026-12-16,0,0,0,1,0,18980,90.5,,,,,20,55.99,1
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-16,1321,1321,1321,1,1321,36485,97.6,,,,,75,7.49,1
+3357650,Pragmata,Pragmata,2026-12-16,0,0,0,1,0,37766,96.5,,,,,34,39.59,1
+883710,Resident Evil 2,Resident Evil,2026-12-16,2622,2622,2622,1,2622,162620,97.1,,,,,80,7.99,1
+2050650,Resident Evil 4,Resident Evil,2026-12-16,6350,6350,6350,1,6350,198442,97.4,,,,,75,9.99,1
+3764200,Resident Evil Requiem,Resident Evil,2026-12-16,0,0,0,1,0,120382,96.1,,,,,43,39.89,1
+1196590,Resident Evil Village,Resident Evil,2026-12-16,0,0,0,1,0,110654,95.8,,,,,75,9.99,1
+1364780,Street Fighter 6,Street Fighter,2026-12-16,5881,5881,5881,1,5881,52584,80.8,,,,,50,19.99,1

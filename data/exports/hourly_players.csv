@@ -1,0 +1,15 @@
+app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday_pt,weekday_num_pt,player_count,price_final,discount_percent
+601150,Devil May Cry 5,Devil May Cry,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,29.99,0
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,3019,29.99,25
+742300,Mega Man 11,Mega Man,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,4.49,85
+1446780,Monster Hunter Rise,Monster Hunter,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,7.99,80
+2246340,Monster Hunter Wilds,Monster Hunter,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,13639,29.99,25
+582010,Monster Hunter: World,Monster Hunter,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,7.79,74
+2638890,Onimusha: Way of the Sword,Onimusha,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,55.99,20
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,1321,7.49,75
+3357650,Pragmata,Pragmata,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,39.59,34
+883710,Resident Evil 2,Resident Evil,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,2622,7.99,80
+2050650,Resident Evil 4,Resident Evil,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,6350,9.99,75
+3764200,Resident Evil Requiem,Resident Evil,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,39.89,43
+1196590,Resident Evil Village,Resident Evil,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,9.99,75
+1364780,Street Fighter 6,Street Fighter,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,5881,19.99,50
