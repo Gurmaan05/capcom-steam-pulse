@@ -23,6 +23,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 601150,Devil May Cry 5,Devil May Cry,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,891,7.49,75
 601150,Devil May Cry 5,Devil May Cry,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,665,7.49,75
 601150,Devil May Cry 5,Devil May Cry,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,829,7.49,75
+601150,Devil May Cry 5,Devil May Cry,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,970,7.49,75
+601150,Devil May Cry 5,Devil May Cry,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,782,7.49,75
+601150,Devil May Cry 5,Devil May Cry,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,691,7.49,75
+601150,Devil May Cry 5,Devil May Cry,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,846,7.49,75
 2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,3019,29.99,25
 2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,2836,29.99,25
 2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,4379,29.99,25
@@ -47,6 +51,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,3959,29.99,25
 2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,3504,29.99,25
 2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,2915,29.99,25
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,4214,29.99,25
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,3822,29.99,25
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,3550,29.99,25
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,3032,29.99,25
 742300,Mega Man 11,Mega Man,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,4.49,85
 742300,Mega Man 11,Mega Man,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,41,4.49,85
 742300,Mega Man 11,Mega Man,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,61,4.49,85
@@ -71,6 +79,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 742300,Mega Man 11,Mega Man,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,58,4.49,85
 742300,Mega Man 11,Mega Man,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,78,4.49,85
 742300,Mega Man 11,Mega Man,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,37,4.49,85
+742300,Mega Man 11,Mega Man,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,63,4.49,85
+742300,Mega Man 11,Mega Man,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,81,4.49,85
+742300,Mega Man 11,Mega Man,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,72,4.49,85
+742300,Mega Man 11,Mega Man,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,34,4.49,85
 1446780,Monster Hunter Rise,Monster Hunter,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,7.99,80
 1446780,Monster Hunter Rise,Monster Hunter,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,4903,7.99,80
 1446780,Monster Hunter Rise,Monster Hunter,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,10361,7.99,80
@@ -95,6 +107,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 1446780,Monster Hunter Rise,Monster Hunter,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,3917,7.99,80
 1446780,Monster Hunter Rise,Monster Hunter,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,3837,7.99,80
 1446780,Monster Hunter Rise,Monster Hunter,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,5529,7.99,80
+1446780,Monster Hunter Rise,Monster Hunter,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,6569,7.99,80
+1446780,Monster Hunter Rise,Monster Hunter,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,3363,7.99,80
+1446780,Monster Hunter Rise,Monster Hunter,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,4303,7.99,80
+1446780,Monster Hunter Rise,Monster Hunter,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,5721,7.99,80
 2246340,Monster Hunter Wilds,Monster Hunter,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,13639,29.99,25
 2246340,Monster Hunter Wilds,Monster Hunter,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,17566,29.99,25
 2246340,Monster Hunter Wilds,Monster Hunter,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,35950,29.99,25
@@ -119,6 +135,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 2246340,Monster Hunter Wilds,Monster Hunter,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,16226,29.99,25
 2246340,Monster Hunter Wilds,Monster Hunter,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,15361,29.99,25
 2246340,Monster Hunter Wilds,Monster Hunter,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,18161,29.99,25
+2246340,Monster Hunter Wilds,Monster Hunter,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,22634,29.99,25
+2246340,Monster Hunter Wilds,Monster Hunter,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,14281,29.99,25
+2246340,Monster Hunter Wilds,Monster Hunter,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,16614,29.99,25
+2246340,Monster Hunter Wilds,Monster Hunter,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,18990,29.99,25
 582010,Monster Hunter: World,Monster Hunter,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,7.79,74
 582010,Monster Hunter: World,Monster Hunter,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,9335,7.79,74
 582010,Monster Hunter: World,Monster Hunter,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,19400,7.79,74
@@ -143,6 +163,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 582010,Monster Hunter: World,Monster Hunter,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,8258,7.79,74
 582010,Monster Hunter: World,Monster Hunter,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,7398,7.79,74
 582010,Monster Hunter: World,Monster Hunter,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,10872,7.79,74
+582010,Monster Hunter: World,Monster Hunter,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,12539,7.79,74
+582010,Monster Hunter: World,Monster Hunter,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,6859,7.79,74
+582010,Monster Hunter: World,Monster Hunter,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,8142,7.79,74
+582010,Monster Hunter: World,Monster Hunter,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,11376,7.79,74
 2638890,Onimusha: Way of the Sword,Onimusha,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,55.99,20
 2638890,Onimusha: Way of the Sword,Onimusha,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,1053,55.99,20
 2638890,Onimusha: Way of the Sword,Onimusha,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,2100,55.99,20
@@ -167,6 +191,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 2638890,Onimusha: Way of the Sword,Onimusha,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,1595,55.99,20
 2638890,Onimusha: Way of the Sword,Onimusha,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,1242,55.99,20
 2638890,Onimusha: Way of the Sword,Onimusha,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,1234,55.99,20
+2638890,Onimusha: Way of the Sword,Onimusha,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,1769,55.99,20
+2638890,Onimusha: Way of the Sword,Onimusha,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,1368,55.99,20
+2638890,Onimusha: Way of the Sword,Onimusha,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,1296,55.99,20
+2638890,Onimusha: Way of the Sword,Onimusha,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,1309,55.99,20
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,1321,7.49,75
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,1813,7.49,75
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,2857,7.49,75
@@ -191,6 +219,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,1683,7.49,75
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,1571,7.49,75
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,1932,7.49,75
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,2050,7.49,75
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,1631,7.49,75
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,1733,7.49,75
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,2022,7.49,75
 3357650,Pragmata,Pragmata,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,39.59,34
 3357650,Pragmata,Pragmata,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,929,39.59,34
 3357650,Pragmata,Pragmata,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,1405,39.59,34
@@ -215,6 +247,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 3357650,Pragmata,Pragmata,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,1666,39.59,34
 3357650,Pragmata,Pragmata,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,1472,39.59,34
 3357650,Pragmata,Pragmata,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,1111,39.59,34
+3357650,Pragmata,Pragmata,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,1727,39.59,34
+3357650,Pragmata,Pragmata,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,1656,39.59,34
+3357650,Pragmata,Pragmata,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,1543,39.59,34
+3357650,Pragmata,Pragmata,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,1198,39.59,34
 883710,Resident Evil 2,Resident Evil,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,2622,7.99,80
 883710,Resident Evil 2,Resident Evil,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,2613,7.99,80
 883710,Resident Evil 2,Resident Evil,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,3976,7.99,80
@@ -239,6 +275,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 883710,Resident Evil 2,Resident Evil,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,3474,7.99,80
 883710,Resident Evil 2,Resident Evil,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,2760,7.99,80
 883710,Resident Evil 2,Resident Evil,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,2667,7.99,80
+883710,Resident Evil 2,Resident Evil,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,3575,7.99,80
+883710,Resident Evil 2,Resident Evil,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,3134,7.99,80
+883710,Resident Evil 2,Resident Evil,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,2806,7.99,80
+883710,Resident Evil 2,Resident Evil,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,2720,7.99,80
 2050650,Resident Evil 4,Resident Evil,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,6350,9.99,75
 2050650,Resident Evil 4,Resident Evil,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,7331,9.99,75
 2050650,Resident Evil 4,Resident Evil,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,12412,9.99,75
@@ -263,6 +303,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 2050650,Resident Evil 4,Resident Evil,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,8720,9.99,75
 2050650,Resident Evil 4,Resident Evil,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,7435,9.99,75
 2050650,Resident Evil 4,Resident Evil,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,8314,9.99,75
+2050650,Resident Evil 4,Resident Evil,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,9946,9.99,75
+2050650,Resident Evil 4,Resident Evil,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,7668,9.99,75
+2050650,Resident Evil 4,Resident Evil,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,7724,9.99,75
+2050650,Resident Evil 4,Resident Evil,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,8739,9.99,75
 3764200,Resident Evil Requiem,Resident Evil,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,39.89,43
 3764200,Resident Evil Requiem,Resident Evil,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,4239,39.89,43
 3764200,Resident Evil Requiem,Resident Evil,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,5856,39.89,43
@@ -287,6 +331,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 3764200,Resident Evil Requiem,Resident Evil,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,5747,39.89,43
 3764200,Resident Evil Requiem,Resident Evil,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,5089,39.89,43
 3764200,Resident Evil Requiem,Resident Evil,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,3909,39.89,43
+3764200,Resident Evil Requiem,Resident Evil,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,5809,39.89,43
+3764200,Resident Evil Requiem,Resident Evil,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,5302,39.89,43
+3764200,Resident Evil Requiem,Resident Evil,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,5033,39.89,43
+3764200,Resident Evil Requiem,Resident Evil,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,3995,39.89,43
 1196590,Resident Evil Village,Resident Evil,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,0,9.99,75
 1196590,Resident Evil Village,Resident Evil,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,1518,9.99,75
 1196590,Resident Evil Village,Resident Evil,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,2545,9.99,75
@@ -311,6 +359,10 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 1196590,Resident Evil Village,Resident Evil,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,2433,9.99,75
 1196590,Resident Evil Village,Resident Evil,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,1731,9.99,75
 1196590,Resident Evil Village,Resident Evil,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,1620,9.99,75
+1196590,Resident Evil Village,Resident Evil,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,2620,9.99,75
+1196590,Resident Evil Village,Resident Evil,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,2292,9.99,75
+1196590,Resident Evil Village,Resident Evil,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,1799,9.99,75
+1196590,Resident Evil Village,Resident Evil,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,1784,9.99,75
 1364780,Street Fighter 6,Street Fighter,2026-12-17 00:00:00,2026-12-16 16:00:00,2026-12-16,16,Wed,3,5881,19.99,50
 1364780,Street Fighter 6,Street Fighter,2026-12-17 06:00:00,2026-12-16 22:00:00,2026-12-16,22,Wed,3,9908,19.99,50
 1364780,Street Fighter 6,Street Fighter,2026-12-17 13:00:00,2026-12-17 05:00:00,2026-12-17,5,Thu,4,37763,19.99,50
@@ -335,3 +387,7 @@ app_id,game,franchise,snapshot_hour_utc,snapshot_hour_pt,date_pt,hour_pt,weekday
 1364780,Street Fighter 6,Street Fighter,2026-12-21 19:00:00,2026-12-21 11:00:00,2026-12-21,11,Mon,1,8283,19.99,50
 1364780,Street Fighter 6,Street Fighter,2026-12-22 01:00:00,2026-12-21 17:00:00,2026-12-21,17,Mon,1,8072,19.99,50
 1364780,Street Fighter 6,Street Fighter,2026-12-22 09:00:00,2026-12-22 01:00:00,2026-12-22,1,Tue,2,16307,19.99,50
+1364780,Street Fighter 6,Street Fighter,2026-12-22 16:00:00,2026-12-22 08:00:00,2026-12-22,8,Tue,2,16720,19.99,50
+1364780,Street Fighter 6,Street Fighter,2026-12-22 22:00:00,2026-12-22 14:00:00,2026-12-22,14,Tue,2,6705,19.99,50
+1364780,Street Fighter 6,Street Fighter,2026-12-23 02:00:00,2026-12-22 18:00:00,2026-12-22,18,Tue,2,9643,19.99,50
+1364780,Street Fighter 6,Street Fighter,2026-12-23 10:00:00,2026-12-23 02:00:00,2026-12-23,2,Wed,3,17860,19.99,50
