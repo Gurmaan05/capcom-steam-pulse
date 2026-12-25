@@ -92,7 +92,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 601150,Devil May Cry 5,Devil May Cry,2026-09-01,951,54,1005,94.6,126723,90
 601150,Devil May Cry 5,Devil May Cry,2026-10-01,973,55,1028,94.6,127751,91
 601150,Devil May Cry 5,Devil May Cry,2026-11-01,678,52,730,92.9,128481,92
-601150,Devil May Cry 5,Devil May Cry,2026-12-01,524,24,548,95.6,129029,93
+601150,Devil May Cry 5,Devil May Cry,2026-12-01,545,24,569,95.8,129050,93
 2054970,Dragon's Dogma 2,Dragon's Dogma,2024-03-01,27643,22132,49775,55.5,49775,0
 2054970,Dragon's Dogma 2,Dragon's Dogma,2024-04-01,7577,3657,11234,67.4,61009,1
 2054970,Dragon's Dogma 2,Dragon's Dogma,2024-05-01,1131,750,1881,60.1,62890,2
@@ -126,7 +126,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 2054970,Dragon's Dogma 2,Dragon's Dogma,2026-09-01,806,271,1077,74.8,80955,30
 2054970,Dragon's Dogma 2,Dragon's Dogma,2026-10-01,1629,416,2045,79.7,83000,31
 2054970,Dragon's Dogma 2,Dragon's Dogma,2026-11-01,701,154,855,82.0,83855,32
-2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-01,363,126,489,74.2,84344,33
+2054970,Dragon's Dogma 2,Dragon's Dogma,2026-12-01,381,128,509,74.9,84364,33
 742300,Mega Man 11,Mega Man,2018-10-01,727,65,792,91.8,792,0
 742300,Mega Man 11,Mega Man,2018-11-01,264,7,271,97.4,1063,1
 742300,Mega Man 11,Mega Man,2018-12-01,52,3,55,94.5,1118,2
@@ -225,7 +225,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 742300,Mega Man 11,Mega Man,2026-09-01,79,15,94,84.0,4612,95
 742300,Mega Man 11,Mega Man,2026-10-01,35,4,39,89.7,4651,96
 742300,Mega Man 11,Mega Man,2026-11-01,22,5,27,81.5,4678,97
-742300,Mega Man 11,Mega Man,2026-12-01,50,18,68,73.5,4746,98
+742300,Mega Man 11,Mega Man,2026-12-01,56,21,77,72.7,4755,98
 1446780,Monster Hunter Rise,Monster Hunter,2022-01-01,10641,1724,12365,86.1,12365,0
 1446780,Monster Hunter Rise,Monster Hunter,2022-02-01,2728,377,3105,87.9,15470,1
 1446780,Monster Hunter Rise,Monster Hunter,2022-03-01,1465,263,1728,84.8,17198,2
@@ -285,7 +285,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 1446780,Monster Hunter Rise,Monster Hunter,2026-09-01,588,87,675,87.1,85063,56
 1446780,Monster Hunter Rise,Monster Hunter,2026-10-01,1268,166,1434,88.4,86497,57
 1446780,Monster Hunter Rise,Monster Hunter,2026-11-01,483,61,544,88.8,87041,58
-1446780,Monster Hunter Rise,Monster Hunter,2026-12-01,480,63,543,88.4,87584,59
+1446780,Monster Hunter Rise,Monster Hunter,2026-12-01,503,67,570,88.2,87611,59
 2246340,Monster Hunter Wilds,Monster Hunter,2025-02-01,46587,31786,78373,59.4,78373,0
 2246340,Monster Hunter Wilds,Monster Hunter,2025-03-01,27771,13434,41205,67.4,119578,1
 2246340,Monster Hunter Wilds,Monster Hunter,2025-04-01,6633,4015,10648,62.3,130226,2
@@ -308,7 +308,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 2246340,Monster Hunter Wilds,Monster Hunter,2026-09-01,1645,642,2287,71.9,208644,19
 2246340,Monster Hunter Wilds,Monster Hunter,2026-10-01,1614,575,2189,73.7,210833,20
 2246340,Monster Hunter Wilds,Monster Hunter,2026-11-01,1475,238,1713,86.1,212546,21
-2246340,Monster Hunter Wilds,Monster Hunter,2026-12-01,1182,432,1614,73.2,214160,22
+2246340,Monster Hunter Wilds,Monster Hunter,2026-12-01,1240,453,1693,73.2,214239,22
 582010,Monster Hunter: World,Monster Hunter,2018-08-01,18032,12059,30091,59.9,30091,0
 582010,Monster Hunter: World,Monster Hunter,2018-09-01,3791,824,4615,82.1,34706,1
 582010,Monster Hunter: World,Monster Hunter,2018-10-01,2369,767,3136,75.5,37842,2
@@ -409,11 +409,11 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 582010,Monster Hunter: World,Monster Hunter,2026-09-01,1341,153,1494,89.8,336361,97
 582010,Monster Hunter: World,Monster Hunter,2026-10-01,1434,171,1605,89.3,337966,98
 582010,Monster Hunter: World,Monster Hunter,2026-11-01,846,90,936,90.4,338902,99
-582010,Monster Hunter: World,Monster Hunter,2026-12-01,867,106,973,89.1,339875,100
+582010,Monster Hunter: World,Monster Hunter,2026-12-01,910,110,1020,89.2,339922,100
 2638890,Onimusha: Way of the Sword,Onimusha,2026-09-01,13349,1536,14885,89.7,14885,0
 2638890,Onimusha: Way of the Sword,Onimusha,2026-10-01,2320,228,2548,91.1,17433,1
 2638890,Onimusha: Way of the Sword,Onimusha,2026-11-01,1383,137,1520,91.0,18953,2
-2638890,Onimusha: Way of the Sword,Onimusha,2026-12-01,382,81,463,82.5,19416,3
+2638890,Onimusha: Way of the Sword,Onimusha,2026-12-01,404,87,491,82.3,19444,3
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-04-01,288,4,292,98.6,292,0
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-05-01,59,2,61,96.7,353,1
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2019-06-01,160,2,162,98.8,515,2
@@ -506,7 +506,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-09-01,302,16,318,95.0,37769,89
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-10-01,304,13,317,95.9,38086,90
 787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-11-01,215,12,227,94.7,38313,91
-787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-01,454,14,468,97.0,38781,92
+787480,Phoenix Wright: Ace Attorney Trilogy,Ace Attorney,2026-12-01,475,14,489,97.1,38802,92
 3357650,Pragmata,Pragmata,2026-04-01,20805,716,21521,96.7,21521,0
 3357650,Pragmata,Pragmata,2026-05-01,7662,321,7983,96.0,29504,1
 3357650,Pragmata,Pragmata,2026-06-01,1549,88,1637,94.6,31141,2
@@ -515,7 +515,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 3357650,Pragmata,Pragmata,2026-09-01,1063,75,1138,93.4,33861,5
 3357650,Pragmata,Pragmata,2026-10-01,1048,65,1113,94.2,34974,6
 3357650,Pragmata,Pragmata,2026-11-01,2913,34,2947,98.8,37921,7
-3357650,Pragmata,Pragmata,2026-12-01,849,57,906,93.7,38827,8
+3357650,Pragmata,Pragmata,2026-12-01,895,60,955,93.7,38876,8
 883710,Resident Evil 2,Resident Evil,2019-01-01,7497,280,7777,96.4,7777,0
 883710,Resident Evil 2,Resident Evil,2019-02-01,4067,174,4241,95.9,12018,1
 883710,Resident Evil 2,Resident Evil,2019-03-01,782,40,822,95.1,12840,2
@@ -611,7 +611,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 883710,Resident Evil 2,Resident Evil,2026-09-01,2159,76,2235,96.6,166551,92
 883710,Resident Evil 2,Resident Evil,2026-10-01,2851,114,2965,96.2,169516,93
 883710,Resident Evil 2,Resident Evil,2026-11-01,1970,85,2055,95.9,171571,94
-883710,Resident Evil 2,Resident Evil,2026-12-01,1542,53,1595,96.7,173166,95
+883710,Resident Evil 2,Resident Evil,2026-12-01,1615,62,1677,96.3,173248,95
 2050650,Resident Evil 4,Resident Evil,2023-03-01,26973,817,27790,97.1,27790,0
 2050650,Resident Evil 4,Resident Evil,2023-04-01,19839,627,20466,96.9,48256,1
 2050650,Resident Evil 4,Resident Evil,2023-05-01,3565,116,3681,96.8,51937,2
@@ -657,7 +657,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 2050650,Resident Evil 4,Resident Evil,2026-09-01,4042,105,4147,97.5,197027,42
 2050650,Resident Evil 4,Resident Evil,2026-10-01,4811,136,4947,97.3,201974,43
 2050650,Resident Evil 4,Resident Evil,2026-11-01,3595,97,3692,97.4,205666,44
-2050650,Resident Evil 4,Resident Evil,2026-12-01,2917,78,2995,97.4,208661,45
+2050650,Resident Evil 4,Resident Evil,2026-12-01,3067,82,3149,97.4,208815,45
 3764200,Resident Evil Requiem,Resident Evil,2026-02-01,54918,2330,57248,95.9,57248,0
 3764200,Resident Evil Requiem,Resident Evil,2026-03-01,32929,1482,34411,95.7,91659,1
 3764200,Resident Evil Requiem,Resident Evil,2026-04-01,5562,299,5861,94.9,97520,2
@@ -668,7 +668,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 3764200,Resident Evil Requiem,Resident Evil,2026-09-01,1738,104,1842,94.4,110073,7
 3764200,Resident Evil Requiem,Resident Evil,2026-10-01,2403,122,2525,95.2,112598,8
 3764200,Resident Evil Requiem,Resident Evil,2026-11-01,9497,104,9601,98.9,122199,9
-3764200,Resident Evil Requiem,Resident Evil,2026-12-01,1943,144,2087,93.1,124286,10
+3764200,Resident Evil Requiem,Resident Evil,2026-12-01,2048,157,2205,92.9,124404,10
 1196590,Resident Evil Village,Resident Evil,2021-05-01,29690,1290,30980,95.8,30980,0
 1196590,Resident Evil Village,Resident Evil,2021-06-01,3543,187,3730,95.0,34710,1
 1196590,Resident Evil Village,Resident Evil,2021-07-01,1524,177,1701,89.6,36411,2
@@ -736,7 +736,7 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 1196590,Resident Evil Village,Resident Evil,2026-09-01,1100,56,1156,95.2,113841,64
 1196590,Resident Evil Village,Resident Evil,2026-10-01,1339,69,1408,95.1,115249,65
 1196590,Resident Evil Village,Resident Evil,2026-11-01,2040,49,2089,97.7,117338,66
-1196590,Resident Evil Village,Resident Evil,2026-12-01,866,44,910,95.2,118248,67
+1196590,Resident Evil Village,Resident Evil,2026-12-01,908,49,957,94.9,118295,67
 1364780,Street Fighter 6,Street Fighter,2023-06-01,8848,1068,9916,89.2,9916,0
 1364780,Street Fighter 6,Street Fighter,2023-07-01,2521,390,2911,86.6,12827,1
 1364780,Street Fighter 6,Street Fighter,2023-08-01,1351,287,1638,82.5,14465,2
@@ -779,4 +779,4 @@ app_id,game,franchise,month,positive,negative,reviews,pct_positive,cumulative_re
 1364780,Street Fighter 6,Street Fighter,2026-09-01,450,203,653,68.9,53186,39
 1364780,Street Fighter 6,Street Fighter,2026-10-01,804,501,1305,61.6,54491,40
 1364780,Street Fighter 6,Street Fighter,2026-11-01,804,239,1043,77.1,55534,41
-1364780,Street Fighter 6,Street Fighter,2026-12-01,351,181,532,66.0,56066,42
+1364780,Street Fighter 6,Street Fighter,2026-12-01,365,188,553,66.0,56087,42
