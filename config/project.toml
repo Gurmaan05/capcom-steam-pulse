@@ -10,7 +10,7 @@
 [project]
 # Paste your Tableau Public link here once the dashboard is published.
 # The daily report links to it.
-dashboard_url = ""
+dashboard_url = "https://public.tableau.com/app/profile/gurmaan.singh/viz/CapcomonSteamPlayerReviewPulse/CapcomonSteam"
 
 [[games]]
 app_id = 3764200

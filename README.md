@@ -4,11 +4,9 @@ An automated data pipeline that tracks 14 Capcom games on Steam. Every hour it p
 review totals and prices from Steam's APIs. It checks the data for problems, loads it into PostgreSQL
 and models it with SQL views for a Tableau Public dashboard and an auto-generated daily report.
 
-**Live dashboard:** _add your Tableau Public link here_ · **Latest report:** [reports/latest.md](reports/latest.md)
+**Live dashboard:** [Capcom on Steam on Tableau Public](https://public.tableau.com/app/profile/gurmaan.singh/viz/CapcomonSteamPlayerReviewPulse/CapcomonSteam) · **Latest report:** [reports/latest.md](reports/latest.md)
 
-<!-- After publishing the dashboard, save a screenshot as docs/dashboard.png and uncomment:
 ![Dashboard](docs/dashboard.png)
--->
 
 ## Questions it answers
 
